@@ -1538,9 +1538,12 @@ const Y2K = (() => {
   function showAuthorNote(panel, opener, onClose) {
     const body = titlePanel(panel, _t('《千年虫》更新公告'), opener, onClose);
     body.parentElement.classList.add('author-note');
+    const studioUrl = 'https://automatic-wildfowl-d0ch94a37e6e3-1533818985.tcloudbaseapp.com/games.html';
     const recommendedUrl = 'https://qiannianchongdlzp.github.io/';
     const backupUrl = 'https://lumi.66rpg.com/works/4x6hak0n5534';
     body.append(
+      h('p', {}, _t('我的个人游戏空间「旧日回声」上线啦！今后我会在这里分享人物故事、创作手记和新作进展，欢迎大家来围观！'), h('br'), h('strong', { text: _t('网址：') }), h('a', { href: studioUrl, target: '_blank', rel: 'noopener noreferrer', text: studioUrl })),
+      h('hr', { class: 'author-note-divider' }),
       h('p', { text: _t('大家好，我是《千年虫》的作者 shark。') }),
       h('p', { html: _t('首先，非常感谢大家一直以来对《千年虫1》的支持与反馈！此前由于我的疏忽，修订版未能成功上传，导致部分玩家体验到的仍是旧版本，也存在一些对话生硬、表达不够自然的问题。<strong>目前《千年虫1》已完成全部的更新和修订！</strong> 本次更新在保留原有剧情的基础上，对大量对话和文字细节进行了重新打磨，使整体表达更加自然，阅读体验也更加流畅。欢迎大家重新体验！') }),
       h('p', { html: _t('另外，<strong>《千年虫2》正式上线啦！</strong>目前提供两个游玩地址，推荐优先使用主站，支持查看实时在线人数及排行榜。如果访问不畅，也可以使用国内备用地址。') }),
