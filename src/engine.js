@@ -961,7 +961,7 @@ const Y2K = (() => {
     return v != null ? v : m.text;
   }
   function msgHtml(m) { const R = m.ref, d = R && DLG[R.d], s = d && d.steps[R.i]; return s && R.o == null && s.html ? s.html : m.html; }
-  // 旧译稿的一部分独白，在中文修订稿里改成了玩家提问。对话编号和步骤位置沿用原存档。
+  // 先套用修订后的说话人和对话顺序，再按所选语言填入台词。步骤编号沿用旧存档。
   const oldHemanLines = new Map(), hemanPauses = [];
   function prepareHemanDialogue() {
     const updates = window.Y2K_HEMAN_ZH || {};
@@ -981,7 +981,6 @@ const Y2K = (() => {
         const edit = updates[d.id]?.[i];
         if (!edit) return;
         if (s.delay && edit.me) hemanPauses.push(ref);
-        if (LANG !== 'zh') return;
         if (edit.choice) {
           edit.choice.forEach((option, o) => Object.assign(s.choice[o], option));
         } else {
@@ -1009,10 +1008,6 @@ const Y2K = (() => {
     // 两个原本只停顿的步骤现在是提问。如果老存档已经走过这里，把问题放回原来的位置。
     for (const ref of hemanPauses) {
       const pos = log.findIndex(m => m.ref?.d === ref.d && m.ref.i === ref.i);
-      if (LANG !== 'zh') {
-        if (pos >= 0) log.splice(pos, 1);
-        continue;
-      }
       const progress = state.dlg?.[ref.d];
       if (pos >= 0 || !(progress?.done || progress?.i > ref.i)) continue;
       const next = log.findIndex(m => m.ref?.d === ref.d && m.ref.i > ref.i);

@@ -47,6 +47,17 @@ function extract(o, out, saverBase) {
   eachObj(o.apps, 'app');
   eachObj(o.contacts2026, 'contact');
   each(o.files, 'file');
+  for (const dialogue of o.dialogues || []) {
+    for (const [index, edit] of Object.entries(hemanText[dialogue.id] || {})) {
+      const step = dialogue.steps[index];
+      if (edit.choice) {
+        edit.choice.forEach((option, i) => Object.assign(step.choice[i], option));
+      } else {
+        delete step.npc; delete step.me; delete step.sys; delete step.delay;
+        Object.assign(step, edit);
+      }
+    }
+  }
   each(o.dialogues, 'dlg');
   each(o.mails2026, 'mail26');
   each(o.items2026, 'item');
@@ -77,6 +88,7 @@ function extract(o, out, saverBase) {
 }
 
 fs.mkdirSync(outDir, { recursive: true });
+const hemanText = JSON.parse(fs.readFileSync(path.join(root, 'src/i18n/heman-zh.json'), 'utf8'));
 let saverBase = 0;
 const report = [];
 for (const name of order) {
