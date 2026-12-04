@@ -160,12 +160,12 @@ wanfeng。林晚的账号。
       html: `<div class="scan" style="padding:16px 20px;font-family:SimSun,'Songti SC',serif;color:#222;">
 <div style="display:flex;justify-content:space-between;border-bottom:3px double #333;padding-bottom:4px;font-size:12px;">
 <span style="font-size:20px;font-weight:bold;letter-spacing:6px;">梧城晚报</span>
-<span>2000 年 2 月 16 日　星期三　农历正月十二　第 3 版 · 社会</span></div>
+<span>2000 年 2 月 16 日　星期三　农历正月十二　第 3 版 · 社会新闻</span></div>
 <div style="display:flex;gap:16px;margin-top:10px;">
 <div style="flex:2;border-right:1px solid #999;padding-right:14px;">
 <div style="font-size:18px;font-weight:bold;margin-bottom:6px;">七中学生东湖溺亡</div>
 <div style="font-size:13px;line-height:1.75;text-indent:2em;">本报讯　2 月 15 日早晨 7 时许，在东湖公园晨练的市民发现北岸附近冰面有一处破裂的冰窟，冰窟边缘留有一只手套，遂报警。经打捞，确认溺亡者为市第七中学高三学生宋某（17 岁）。</div>
-<div style="font-size:13px;line-height:1.75;text-indent:2em;">据警方初步调查，宋某于 14 日晚八时许独自离家外出，此后在东湖北岸一带进入未开放冰面，不慎落入冰窟。现场未发现打斗痕迹。警方初步判断为夜间独自上冰、失足落水。</div>
+<div style="font-size:13px;line-height:1.75;text-indent:2em;">据警方初步调查，宋某于 14 日晚 8 时许独自离家外出，此后在东湖北岸一带进入未开放冰面，不慎落入冰窟。现场未发现打斗痕迹。警方初步判断为夜间独自上冰、失足落水。</div>
 <div style="font-size:13px;line-height:1.75;text-indent:2em;">东湖公园管理处提醒市民：立春以后气温回升，湖面冰层已开始变薄，标有“危险”字样的冰窟区域严禁进入。露天溜冰场将于本月 20 日提前关闭。</div>
 </div>
 <div style="flex:1;font-size:12px;line-height:1.6;">
@@ -231,7 +231,7 @@ wanfeng。林晚的账号。
 1999.1.17　东湖　高二(2)班<br>
 后排左起：赵鹏　刘洋　周婷　宋知远　王磊　马俊　苏芮　孙倩<br>
 前排左起：何蔓　陈小雨　李静　（还有一个看不清）　林晚<br>
-大鹏说：以后溜冰都在这儿集合，就叫“老地方”！</div>
+周婷说，以后就在这儿集合，叫“老地方”。</div>
 <div class="hand" style="font-size:13px;color:#555;text-align:right;">——许嘉 拍</div></div>` },
 
     { id: "c3_ticket", path: "C:/我的文档/照片/票根.jpg", type: "img", date: "1999-02-03 18:26", size: "54 KB",
@@ -288,7 +288,7 @@ wanfeng。林晚的账号。
       html: `<div style="font-family:SimSun,serif;max-width:420px;margin:20px auto;border:3px double #c03;padding:16px;background:#fff6f6;">
 <div style="font-size:12px;color:#888;">梧桐树下 · 电子贺卡　　From：小芮(xiaorui)　To：静静(lijing)　2000-02-14 07:12</div>
 <div style="font-size:22px;color:#c03;text-align:center;margin:14px 0;">广播站姐妹情人节快乐！！！</div>
-<div style="font-size:14px;line-height:1.8;">静静！！今天的早播你念得超好！！<br>“各位老师、同学，早上好！今天是二月十四日，星期一！”——这一句你比我念得还标准！！<br>以后的早播我们一起加油！！<br>——小芮</div></div>` },
+<div style="font-size:14px;line-height:1.8;">静静！！今天的早播你念得超好！！<br>“各位老师、同学，早上好！今天是2月14日，星期一！”——这一句你比我念得还标准！！<br>以后的早播我们一起加油！！<br>——小芮</div></div>` },
 
     { id: "c3_card6", path: "C:/Program Files/WTBBS/DATA/CARD/CARD0006.HTM", type: "htm", date: "2000-02-14 12:48", requires: "ch3",
       html: `<div style="font-family:SimSun,serif;max-width:420px;margin:20px auto;border:3px double #c03;padding:16px;background:#fff6f6;">
@@ -338,15 +338,15 @@ wanfeng。林晚的账号。
       { id: 1605, board: "guanshui", title: "千禧网吧寒假通宵价出炉！！", author: "liuyang", date: "2000-01-08 19:10", views: 156, requires: "ch3",
         posts: [
           { author: "liuyang", date: "2000-01-08 19:10", html: "寒假通宵：晚 10 点到早 8 点，十块！！<br>3 号包间四台机器连着，星际 2v2 无敌。<br>报我名字老板不打折，但会多给一瓶汽水。" },
-          { author: "leilei", date: "2000-01-08 19:22", html: "你妈知道吗" },
-          { author: "liuyang", date: "2000-01-08 19:25", html: "我妈以为我在你家复习" },
-          { author: "leilei", date: "2000-01-08 19:26", html: "？？？那我妈以为我在哪" },
+          { author: "leilei", date: "2000-01-08 19:22", html: "期末还没考呢！！" },
+          { author: "liuyang", date: "2000-01-08 19:25", html: "所以说的是寒假啊" },
+          { author: "leilei", date: "2000-01-08 19:26", html: "……那算我一个" },
           { author: "majun", date: "2000-01-08 20:40", html: "千禧网吧门口那个“千禧”的灯管坏了一半，现在晚上看是“千口网吧”" },
         ] },
 
       { id: 1607, board: "xinqing", title: "婷婷，我好想你", author: "sunqian", date: "2000-01-10 22:47", views: 203, requires: "ch3",
         posts: [
-          { author: "sunqian", date: "2000-01-10 22:47", html: "今天收拾抽屉，翻出来你借我的那支粉色的笔。<br>你说等千禧年过完了再还你。<br>我一直坐在你旁边，到现在上课还会往右边看。<br>你的版我替你看着，不会让人在这里乱说话的。" },
+          { author: "sunqian", date: "2000-01-10 22:47", html: "今天收拾抽屉，翻出来你借我的那支粉色的笔。<br>你说不急，等过完千禧年再还你。<br>我一直坐在你旁边，到现在上课还会往右边看。<br>你的版我替你看着，不会让人在这里乱说话的。" },
           { author: "xiaoyu", date: "2000-01-10 23:05", html: "抱抱倩倩。" },
           { author: "xiaorui", date: "2000-01-11 06:58", html: "婷婷……我每天早上开广播的时候，都会想起你站在我旁边试麦的样子。<br>“喂喂，一二三，偶是周婷~”" },
           { author: "leilei", date: "2000-01-11 12:30", html: "婷婷一路走好。" },
@@ -374,10 +374,10 @@ wanfeng。林晚的账号。
 
       { id: 1614, board: "guanshui", title: "周六东湖溜冰！老地方集合！", author: "zhaopeng", date: "2000-01-18 13:20", ip: "192.168.1.150", views: 188, requires: "ch3",
         posts: [
-          { author: "zhaopeng", date: "2000-01-18 13:20", html: "考完试头一个周六，谁跟我去东湖滑冰？<br>周六（22 号）上午九点，东湖溜冰场，<b>老地方</b>集合。<br>老地方就是去年一月全班去溜冰、拍大合影的那个地方，不认识路的跟我走。<br>冰刀自备，没有的现场租，五块钱一小时。" },
+          { author: "zhaopeng", date: "2000-01-18 13:20", html: "考完试头一个周六，谁跟我去东湖滑冰？<br>周六（22 号）上午九点，东湖溜冰场，<b>老地方</b>集合。<br>老地方就是去年 1 月全班去溜冰、拍大合影的那个地方，不认识路的跟我走。<br>冰刀自备，没有的现场租，五块钱一小时。" },
           { author: "leilei", date: "2000-01-18 13:31", html: "去去去！！去年我摔了八跤，这次要报仇！" },
           { author: "xiaoyu", date: "2000-01-18 14:05", html: "我周六要去补英语……你们玩得开心。" },
-          { author: "liuyang", date: "2000-01-18 14:40", html: "网吧不香吗" },
+          { author: "liuyang", date: "2000-01-18 14:40", html: "去网吧不比这痛快" },
           { author: "yuanfang", date: "2000-01-18 20:12", html: "注意安全。去年那片冰窟附近不要过去，管理处插了牌子。高三了，别摔断胳膊。" },
           { author: "zhaopeng", date: "2000-01-18 20:20", html: "收到班长！" },
           { author: "sunqian", date: "2000-01-19 09:10", html: "去年婷婷就站在那棵树底下唱歌……我不去了。" },
@@ -407,10 +407,10 @@ wanfeng。林晚的账号。
 
       { id: 1625, board: "guanshui", title: "高考倒计时 157 天！！", author: "leilei", date: "2000-02-01 07:30", views: 140, requires: "ch3",
         posts: [
-          { author: "leilei", date: "2000-02-01 07:30", html: "今天 2 月 1 号，离 7 月 7 号还有 157 天。<br>今年是闰年，二月有 29 天，白白多出一天要复习，谢谢老天。" },
+          { author: "leilei", date: "2000-02-01 07:30", html: "今天 2 月 1 号，离 7 月 7 号还有 157 天。<br>今年是闰年，2 月有 29 天，白白多出一天要复习，谢谢老天。" },
           { author: "xiaoyu", date: "2000-02-01 08:12", html: "我算了一下，是 157 天没错。" },
           { author: "zhaopeng", date: "2000-02-01 09:00", html: "157 天，每天少打一小时游戏，就是 157 小时。（刘洋看到请回答）" },
-          { author: "liuyang", date: "2000-02-01 11:45", html: "已读不回" },
+          { author: "liuyang", date: "2000-02-01 11:45", html: "路过，没看见" },
         ] },
 
       { id: 1628, board: "guanshui", title: "龙年大吉！！全站拜年帖", author: "leilei", date: "2000-02-05 00:01", views: 410, requires: "ch3",
@@ -477,7 +477,7 @@ wanfeng。林晚的账号。
         posts: [
           { author: "xiaoyu", date: "2000-02-15 08:30", html: "今天早上顾老师在班里说了班长的事。<br>昨天下午他还站在讲台上收数学卷子，说我们班交得最慢。<br>他的座位还空着，卷子还在他桌上，一张一张码得很整齐。<br>我不知道该说什么。<br>班长，你不用再考第一了。" },
           { author: "zhaopeng", date: "2000-02-15 09:02", html: "班长，一路走好。" },
-          { author: "leilei", date: "2000-02-15 09:20", html: "他昨天还骂我作业抄得太明显……" },
+          { author: "leilei", date: "2000-02-15 09:20", html: "他昨天还骂我作业抄的太明显……" },
           { author: "sunqian", date: "2000-02-15 10:15", html: "报纸上会说是意外吧。又是意外。" },
           { author: "xiaorui", date: "2000-02-15 21:40", html: "……" },
         ] },
@@ -499,7 +499,7 @@ wanfeng。林晚的账号。
 
       { id: 1652, board: "xiaoyuan", title: "【转】教导处通知：晚自习后请结伴回家", author: "xiaoyu", date: "2000-02-17 12:10", ip: "192.168.1.150", views: 344, requires: "ch3",
         posts: [
-          { author: "xiaoyu", date: "2000-02-17 12:10", html: "教导处通知：<br>近期气温回升，东湖冰面开始融化，严禁学生上冰。<br>晚自习放学后请同学们结伴回家，不要在外单独逗留。<br>如收到陌生人或可疑的约见信息，请及时报告班主任。<br>——学习委员 陈小雨 转" },
+          { author: "xiaoyu", date: "2000-02-17 12:10", html: "（顾老师让我转到 BBS 上）<br><br>通　知<br><br>近期气温回升，东湖冰面开始融化。为保证学生安全，现通知如下：<br>一、严禁学生上冰；<br>二、晚自习放学后请结伴回家，不要在外单独逗留；<br>三、如收到陌生人或可疑的约见信息，请及时报告班主任。<br>特此通知。<br><br>梧城市第七中学教导处<br>2000 年 2 月 17 日" },
           { author: "zhaopeng", date: "2000-02-17 12:40", html: "男生分组送女生，名单我来排，今晚开始。" },
           { author: "lijing", date: "2000-02-17 13:05", html: "广播站的同学早上六点半就要到，能不能也有人陪一下……" },
           { author: "zhaopeng", date: "2000-02-17 13:20", html: "早上我陪。我家离学校近。" },
@@ -508,7 +508,7 @@ wanfeng。林晚的账号。
       { id: 1655, board: "xinqing", title: "为什么是他们", author: "sunqian", date: "2000-02-19 23:10", views: 620, requires: "ch3",
         posts: [
           { author: "sunqian", date: "2000-02-19 23:10", html: "婷婷，班长。<br>一个在水塔，一个在东湖。<br>千年虫说“第一个”“第二个”。那第三个是谁？<br>我晚上不敢关灯睡觉。" },
-          { author: "majun", date: "2000-02-19 23:25", html: "我听说……跟去年那个帖子有关。你们自己想想，去年五月那会儿，婷婷和班长……算了，不说了。" },
+          { author: "majun", date: "2000-02-19 23:25", html: "我听说……跟去年那个帖子有关。你们自己想想，去年 5 月那会儿，婷婷和班长……算了，不说了。" },
           { author: "leilei", date: "2000-02-19 23:30", html: "马俊你够了。" },
           { author: "xiaorui", date: "2000-02-19 23:52", html: "求求你们别说了。" },
           { author: "xiaoyu", date: "2000-02-20 00:10", html: "倩倩，明天晚上我陪你走。" },
@@ -641,7 +641,7 @@ wanfeng。林晚的账号。
       { id: "c3_mail_n33", from: "yuanfang", to: "xiaoyu", date: "2000-02-10 21:30", subject: "补课作业", requires: "ch3",
         body: "陈小雨：<br>数学两套卷子周五前收齐，交到我这里。没交的名单周六给我。<br>——宋知远" },
       { id: "c3_mail_y2k2", from: "Y2K", to: "yuanfang", date: "1900-02-12 18:36", subject: "第二个", requires: "ch3",
-        body: "第二个是你。<br><br>去年五月十七号晚上，你坐在六号机。你旁边坐的是谁，你比我清楚。<br>不会在有人替你们瞒着了。" },
+        body: "第二个是你。<br><br>去年5月17号晚上，你坐在六号机。你旁边坐的是谁，你比我清楚。<br>不会在有人替你们瞒着了。" },
       { id: "c3_mail_n34", from: "majun", to: "leilei", date: "2000-02-13 20:40", subject: "情人节", requires: "ch3",
         body: "明天你送谁？别说你又群发贺卡。" },
       { id: "c3_mail_n35", from: "lijing", to: "xiaorui", date: "2000-02-14 13:05", subject: "周三早播", requires: "ch3",
@@ -668,10 +668,10 @@ wanfeng。林晚的账号。
       { id: "c3_gx_0109_leilei", contact: "leilei", date: "2000-01-09", requires: "ch3",
         lines: [
           { who: "them", time: "21:30:02", text: "嘉！！期末复习开始了没！" },
-          { who: "me", time: "21:30:40", text: "还没考。十七号才开始" },
+          { who: "me", time: "21:30:40", text: "还没考。17号才开始" },
           { who: "them", time: "21:31:05", text: "考完去千禧网吧通宵！刘洋包了3号间" },
           { who: "me", time: "21:31:30", text: "不去。服务器要备份" },
-          { who: "them", time: "21:31:50", text: "你跟服务器过一辈子吧 T_T" },
+          { who: "them", time: "21:31:50", text: "备份备份，你就知道备份 T_T" },
           { who: "them", time: "21:32:20", text: "对了，灌水乐园有人发广告，卖什么“千年虫防护卡”，一张五十，你删一下" },
           { who: "me", time: "21:33:01", text: "删了" },
           { who: "them", time: "21:33:15", text: "效率！！" },
@@ -792,7 +792,7 @@ wanfeng。林晚的账号。
   {
     "who": "them",
     "time": "23:15:58",
-    "text": "我一开始以为是谁的恶作剧。可是信里写了，去年五月十七号晚上，我坐在六号机。"
+    "text": "我一开始以为是谁的恶作剧。可是信里写了，去年5月17号晚上，我坐在六号机。"
   },
   {
     "who": "them",
@@ -842,7 +842,7 @@ wanfeng。林晚的账号。
   {
     "who": "me",
     "time": "23:22:10",
-    "text": "说你的事。"
+    "text": "先说你的事。"
   },
   {
     "who": "them",
@@ -872,7 +872,7 @@ wanfeng。林晚的账号。
   {
     "who": "them",
     "time": "23:26:30",
-    "text": "周婷说要让全校都知道。苏芮打字快，又知道站长密码——她说四月有一次你在机房登录，她站在你后面，看见了。"
+    "text": "周婷说要让全校都知道。苏芮打字快，又知道站长密码——她说4月有一次你在机房登录，她站在你后面，看见了。"
   },
   {
     "who": "them",
@@ -897,7 +897,7 @@ wanfeng。林晚的账号。
   {
     "who": "them",
     "time": "23:30:02",
-    "text": "六月以后我有时还会想，别人也没比我做得少，为什么只有我睡不着。"
+    "text": "6月以后我有时还会想，别人也没比我做得少，为什么只有我睡不着。"
   },
   {
     "who": "them",
@@ -1067,7 +1067,7 @@ wanfeng。林晚的账号。
           { who: "me", time: "21:10:30", text: "在" },
           { who: "them", time: "21:10:52", text: "班长的事……你知道了吧" },
           { who: "me", time: "21:11:20", text: "知道" },
-          { who: "them", time: "21:11:45", text: "我今天一整天都是懵的。昨天下午他还骂我作业抄得太明显……" },
+          { who: "them", time: "21:11:45", text: "我今天一整天都是懵的。昨天下午他还骂我作业抄的太明显……" },
           { who: "them", time: "21:12:30", text: "BBS上那个《第二个》你看到没" },
           { who: "me", time: "21:12:50", text: "看到了" },
           { who: "them", time: "21:13:20", text: "马俊在灌水乐园发帖说千年虫是你。我跟他吵了一架。" },
@@ -1085,7 +1085,7 @@ wanfeng。林晚的账号。
           { who: "them", time: "21:02:40", text: "在的！……许嘉？你找我？" },
           { who: "me", time: "21:03:05", text: "宋知远的事你知道了。" },
           { who: "them", time: "21:03:41", text: "嗯……今天全班都在哭。我到现在手还是凉的。" },
-          { who: "me", time: "21:04:20", text: "我长话短说。他13号晚上跟我说了去年五月的事。" },
+          { who: "me", time: "21:04:20", text: "我长话短说。他13号晚上跟我说了去年5月的事。" },
           { who: "them", time: "21:04:52", text: "……他说什么了？" },
           { who: "me", time: "21:05:10", text: "帖子。你们三个。" },
           { who: "them", time: "21:08:33", text: "你想怎么样" },
@@ -1244,7 +1244,7 @@ wanfeng。林晚的账号。
       solvedText: "千年虫知道是我们三个，小心。——这是宋知远想办法提醒苏芮。",
     },
 
-    // 解法：帖子 1614（大鹏 2000-01-18）：“老地方就是去年一月全班去溜冰、拍大合影的那个地方”。
+    // 解法：帖子 1614（大鹏 2000-01-18）：“老地方就是去年 1 月全班去溜冰、拍大合影的那个地方”。
     //       照片《东湖溜冰_990117.jpg》：大合影在一棵柳树下，旁边木牌“东湖公园 北岸”；背面“以后溜冰都在这儿集合，就叫‘老地方’”。
     //       旁证：站内信 c3_mail_n09（宋知远 1999-01-14：北岸那棵大柳树下集合）、晚报“北岸附近冰面”。答案：北岸柳树下。
     c3_p_oldplace: {
@@ -1344,7 +1344,7 @@ wanfeng。林晚的账号。
         "1900 年 = 发信电脑没打千年虫补丁。周婷、宋知远都是写帖子的人——三个里只剩苏芮。",
       ],
       onSolve: { toast: "推理板「冰面」已完成。" },
-      solvedText: "按当年事件的顺序，威胁对象指向参与造谣的三人：周婷、宋知远，随后是苏芮。接下来核对三月的资料，查清第三起事件。",
+      solvedText: "按当年事件的顺序，威胁对象指向参与造谣的三人：周婷、宋知远，随后是苏芮。接下来核对 3 月的资料，查清第三起事件。",
     },
   },
 

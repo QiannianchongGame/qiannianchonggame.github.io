@@ -1,4 +1,5 @@
-Y2K.lang("ja", {
+// Updated translations for the 2026-12-04 source revision.
+Y2K.lang('ja', {
   "dlg.c3_d_morning.steps.4.me": "ほかの人のも読めます。管理画面に入れたので。",
   "dlg.c3_d_y2kmail.steps.1.me": "1900年で合ってます。どうりで、その年の2月のメールに混じってなかったわけです。",
   "dlg.c3_d_rui.steps.3.me": "宋知遠から電子カードが届いた話も出てます。",
@@ -17,11 +18,9 @@ Y2K.lang("ja", {
   "file.c3_news.caption": "夕刊_0216.jpg —— 「梧城夕報」2000年2月16日第3面の切り抜き。",
   "file.c3_news.html": "<div class=\"scan\" style=\"padding:16px 20px;font-family:SimSun,'Songti SC',serif;color:#222;\">\n<div style=\"display:flex;justify-content:space-between;border-bottom:3px double #333;padding-bottom:4px;font-size:12px;\">\n<span style=\"font-size:20px;font-weight:bold;letter-spacing:6px;\">梧城夕報</span>\n<span>2000年2月16日 水曜日 旧暦1月12日 第3面・社会</span></div>\n<div style=\"display:flex;gap:16px;margin-top:10px;\">\n<div style=\"flex:2;border-right:1px solid #999;padding-right:14px;\">\n<div style=\"font-size:18px;font-weight:bold;margin-bottom:6px;\">七中の生徒、東湖で溺死</div>\n<div style=\"font-size:13px;line-height:1.75;text-indent:2em;\">本紙報道　2月15日午前7時頃、東湖公園で朝の運動をしていた市民が、北岸付近の氷に穴が開き、縁に手袋が片方残されているのを発見し、通報した。引き揚げ後、遺体は市第七中学高校三年の宋さん（17歳）と確認された。</div>\n<div style=\"font-size:13px;line-height:1.75;text-indent:2em;\">警察の初期捜査によると、宋さんは14日午後8時頃に一人で外出。その後、東湖北岸の開放されていない氷上に入り、誤って氷の穴に落ちたとみられる。現場に争った形跡はなく、警察は夜間に一人で氷上に出て、足を滑らせて転落した可能性が高いとみている。</div>\n<div style=\"font-size:13px;line-height:1.75;text-indent:2em;\">東湖公園管理事務所は、立春以降の気温上昇で湖の氷が薄くなっているとして注意を呼びかけている。「危険」と表示された氷の穴の周辺は立ち入り厳禁。屋外スケート場は予定を早め、今月20日に閉鎖する。</div>\n</div>\n<div style=\"flex:1;font-size:12px;line-height:1.6;\">\n<div style=\"font-weight:bold;font-size:14px;\">短信</div>\n<div style=\"margin:4px 0;\">· 梧桐路の元宵節灯籠祭りは19日から。入場券が必要。</div>\n<div style=\"margin:4px 0;\">· 市内電話番号の桁数変更に伴い、一部旧型電話機は営業所で無料調整を実施。</div>\n<div style=\"margin:4px 0;\">· 新華書店に大学統一入試の参考書コーナーが開設。</div>\n<div style=\"margin-top:10px;border:1px solid #555;padding:6px;text-align:center;\">\n<b>金穂リピートプレーヤー</b><br>英語のリスニング学習に<br>五一百貨2階</div>\n</div></div></div>",
   "file.c3_photo_ice.caption": "東湖スケート_990117.jpg —— 写真の表裏のスキャン。撮影者は写真に写っていない。",
-  "file.c3_photo_ice.html": "<div class=\"photo\"><svg viewBox=\"0 0 640 420\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"SimSun, 'Songti SC', serif\">\n<rect width=\"640\" height=\"420\" fill=\"#cfd9e0\"/>\n<rect y=\"0\" width=\"640\" height=\"170\" fill=\"#e9eef1\"/>\n<path d=\"M0 150 Q160 135 320 148 T640 140 L640 170 L0 170Z\" fill=\"#b8c3c9\"/>\n<rect y=\"170\" width=\"640\" height=\"250\" fill=\"#dfe8ee\"/>\n<path d=\"M0 300 L640 280\" stroke=\"#c4d0d8\" stroke-width=\"2\"/>\n<path d=\"M30 360 L610 330\" stroke=\"#c4d0d8\" stroke-width=\"2\"/>\n<!-- 柳树 -->\n<rect x=\"486\" y=\"70\" width=\"16\" height=\"140\" fill=\"#5b4a3a\"/>\n<path d=\"M494 75 Q470 40 440 60\" stroke=\"#5b4a3a\" stroke-width=\"6\" fill=\"none\"/>\n<path d=\"M494 80 Q530 40 565 62\" stroke=\"#5b4a3a\" stroke-width=\"6\" fill=\"none\"/>\n<g stroke=\"#7a6a55\" stroke-width=\"1.5\" fill=\"none\">\n<path d=\"M440 60 Q436 110 444 160\"/><path d=\"M452 54 Q448 110 458 170\"/><path d=\"M466 50 Q462 120 470 175\"/>\n<path d=\"M520 48 Q526 110 518 168\"/><path d=\"M540 52 Q546 115 540 172\"/><path d=\"M558 60 Q566 120 560 165\"/>\n<path d=\"M478 46 Q474 110 482 150\"/><path d=\"M506 44 Q512 105 506 150\"/></g>\n<!-- 木牌 -->\n<rect x=\"566\" y=\"150\" width=\"6\" height=\"70\" fill=\"#6b5435\"/>\n<rect x=\"540\" y=\"138\" width=\"80\" height=\"34\" fill=\"#8a6b42\" stroke=\"#4e3b22\"/>\n<text x=\"580\" y=\"153\" font-size=\"11\" fill=\"#f3ead6\" text-anchor=\"middle\">东湖公园</text>\n<text x=\"580\" y=\"167\" font-size=\"12\" fill=\"#f3ead6\" text-anchor=\"middle\">北 岸</text>\n<!-- 远处危险牌 -->\n<rect x=\"96\" y=\"176\" width=\"4\" height=\"34\" fill=\"#8b1e1e\"/>\n<rect x=\"76\" y=\"170\" width=\"44\" height=\"16\" fill=\"#c22a2a\"/>\n<text x=\"98\" y=\"182\" font-size=\"10\" fill=\"#fff\" text-anchor=\"middle\">危险</text>\n<path d=\"M60 214 Q98 204 136 216 Q98 226 60 214Z\" fill=\"#9fb2bf\"/>\n<!-- 人群剪影 -->\n<g fill=\"#3a3f47\">\n<circle cx=\"150\" cy=\"232\" r=\"11\"/><rect x=\"138\" y=\"244\" width=\"24\" height=\"52\" rx=\"6\"/>\n<circle cx=\"188\" cy=\"228\" r=\"11\"/><rect x=\"176\" y=\"240\" width=\"24\" height=\"56\" rx=\"6\"/>\n<circle cx=\"226\" cy=\"230\" r=\"11\"/><rect x=\"214\" y=\"242\" width=\"24\" height=\"54\" rx=\"6\"/>\n<circle cx=\"264\" cy=\"226\" r=\"11\"/><rect x=\"252\" y=\"238\" width=\"24\" height=\"58\" rx=\"6\"/>\n<circle cx=\"302\" cy=\"230\" r=\"11\"/><rect x=\"290\" y=\"242\" width=\"24\" height=\"54\" rx=\"6\"/>\n<circle cx=\"340\" cy=\"228\" r=\"11\"/><rect x=\"328\" y=\"240\" width=\"24\" height=\"56\" rx=\"6\"/>\n<circle cx=\"378\" cy=\"232\" r=\"11\"/><rect x=\"366\" y=\"244\" width=\"24\" height=\"52\" rx=\"6\"/>\n<circle cx=\"416\" cy=\"230\" r=\"11\"/><rect x=\"404\" y=\"242\" width=\"24\" height=\"54\" rx=\"6\"/>\n<circle cx=\"200\" cy=\"292\" r=\"12\"/><rect x=\"187\" y=\"305\" width=\"26\" height=\"54\" rx=\"6\"/>\n<circle cx=\"250\" cy=\"290\" r=\"12\"/><rect x=\"237\" y=\"303\" width=\"26\" height=\"56\" rx=\"6\"/>\n<circle cx=\"300\" cy=\"292\" r=\"12\"/><rect x=\"287\" y=\"305\" width=\"26\" height=\"54\" rx=\"6\"/>\n<circle cx=\"350\" cy=\"290\" r=\"12\"/><rect x=\"337\" y=\"303\" width=\"26\" height=\"56\" rx=\"6\"/>\n<circle cx=\"400\" cy=\"292\" r=\"12\"/><rect x=\"387\" y=\"305\" width=\"26\" height=\"54\" rx=\"6\"/>\n</g>\n<g fill=\"#b33a3a\"><rect x=\"252\" y=\"246\" width=\"24\" height=\"10\"/><rect x=\"290\" y=\"248\" width=\"24\" height=\"10\"/></g>\n<text x=\"608\" y=\"404\" font-size=\"18\" fill=\"#f08a2a\" text-anchor=\"end\" font-family=\"'Courier New', monospace\" font-weight=\"bold\">99 1 17</text>\n</svg></div>\n<div class=\"scan\" style=\"margin-top:12px;padding:14px 18px;\">\n<div style=\"font-size:12px;color:#7a6a48;\">（写真の裏面）</div>\n<div class=\"hand\" style=\"font-size:16px;line-height:1.9;\">\n1999.1.17 東湖 高校二年二組<br>\n後列左から：趙鵬 劉洋 周婷 宋知遠 王磊 馬俊 蘇芮 孫倩<br>\n前列左から：何蔓 陳小雨 李静 （もう一人は不鮮明） 林晩<br>\n大鵬曰く「これからスケートの集合はここ。『いつもの場所』って呼ぼう！」</div>\n<div class=\"hand\" style=\"font-size:13px;color:#555;text-align:right;\">——撮影：許嘉</div></div><section class=\"i18n-notes\"><p>写真内の看板：东湖公园＝東湖公園、北岸＝北岸、危险＝危険。日付表示：99 1 17。</p></section>",
+  "file.c3_photo_ice.html": "<div class=\"photo\"><svg viewBox=\"0 0 640 420\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"SimSun, 'Songti SC', serif\">\n<rect width=\"640\" height=\"420\" fill=\"#cfd9e0\"/>\n<rect y=\"0\" width=\"640\" height=\"170\" fill=\"#e9eef1\"/>\n<path d=\"M0 150 Q160 135 320 148 T640 140 L640 170 L0 170Z\" fill=\"#b8c3c9\"/>\n<rect y=\"170\" width=\"640\" height=\"250\" fill=\"#dfe8ee\"/>\n<path d=\"M0 300 L640 280\" stroke=\"#c4d0d8\" stroke-width=\"2\"/>\n<path d=\"M30 360 L610 330\" stroke=\"#c4d0d8\" stroke-width=\"2\"/>\n<!-- 柳树 -->\n<rect x=\"486\" y=\"70\" width=\"16\" height=\"140\" fill=\"#5b4a3a\"/>\n<path d=\"M494 75 Q470 40 440 60\" stroke=\"#5b4a3a\" stroke-width=\"6\" fill=\"none\"/>\n<path d=\"M494 80 Q530 40 565 62\" stroke=\"#5b4a3a\" stroke-width=\"6\" fill=\"none\"/>\n<g stroke=\"#7a6a55\" stroke-width=\"1.5\" fill=\"none\">\n<path d=\"M440 60 Q436 110 444 160\"/><path d=\"M452 54 Q448 110 458 170\"/><path d=\"M466 50 Q462 120 470 175\"/>\n<path d=\"M520 48 Q526 110 518 168\"/><path d=\"M540 52 Q546 115 540 172\"/><path d=\"M558 60 Q566 120 560 165\"/>\n<path d=\"M478 46 Q474 110 482 150\"/><path d=\"M506 44 Q512 105 506 150\"/></g>\n<!-- 木牌 -->\n<rect x=\"566\" y=\"150\" width=\"6\" height=\"70\" fill=\"#6b5435\"/>\n<rect x=\"540\" y=\"138\" width=\"80\" height=\"34\" fill=\"#8a6b42\" stroke=\"#4e3b22\"/>\n<text x=\"580\" y=\"153\" font-size=\"11\" fill=\"#f3ead6\" text-anchor=\"middle\">东湖公园</text>\n<text x=\"580\" y=\"167\" font-size=\"12\" fill=\"#f3ead6\" text-anchor=\"middle\">北 岸</text>\n<!-- 远处危险牌 -->\n<rect x=\"96\" y=\"176\" width=\"4\" height=\"34\" fill=\"#8b1e1e\"/>\n<rect x=\"76\" y=\"170\" width=\"44\" height=\"16\" fill=\"#c22a2a\"/>\n<text x=\"98\" y=\"182\" font-size=\"10\" fill=\"#fff\" text-anchor=\"middle\">危险</text>\n<path d=\"M60 214 Q98 204 136 216 Q98 226 60 214Z\" fill=\"#9fb2bf\"/>\n<!-- 人群剪影 -->\n<g fill=\"#3a3f47\">\n<circle cx=\"150\" cy=\"232\" r=\"11\"/><rect x=\"138\" y=\"244\" width=\"24\" height=\"52\" rx=\"6\"/>\n<circle cx=\"188\" cy=\"228\" r=\"11\"/><rect x=\"176\" y=\"240\" width=\"24\" height=\"56\" rx=\"6\"/>\n<circle cx=\"226\" cy=\"230\" r=\"11\"/><rect x=\"214\" y=\"242\" width=\"24\" height=\"54\" rx=\"6\"/>\n<circle cx=\"264\" cy=\"226\" r=\"11\"/><rect x=\"252\" y=\"238\" width=\"24\" height=\"58\" rx=\"6\"/>\n<circle cx=\"302\" cy=\"230\" r=\"11\"/><rect x=\"290\" y=\"242\" width=\"24\" height=\"54\" rx=\"6\"/>\n<circle cx=\"340\" cy=\"228\" r=\"11\"/><rect x=\"328\" y=\"240\" width=\"24\" height=\"56\" rx=\"6\"/>\n<circle cx=\"378\" cy=\"232\" r=\"11\"/><rect x=\"366\" y=\"244\" width=\"24\" height=\"52\" rx=\"6\"/>\n<circle cx=\"416\" cy=\"230\" r=\"11\"/><rect x=\"404\" y=\"242\" width=\"24\" height=\"54\" rx=\"6\"/>\n<circle cx=\"200\" cy=\"292\" r=\"12\"/><rect x=\"187\" y=\"305\" width=\"26\" height=\"54\" rx=\"6\"/>\n<circle cx=\"250\" cy=\"290\" r=\"12\"/><rect x=\"237\" y=\"303\" width=\"26\" height=\"56\" rx=\"6\"/>\n<circle cx=\"300\" cy=\"292\" r=\"12\"/><rect x=\"287\" y=\"305\" width=\"26\" height=\"54\" rx=\"6\"/>\n<circle cx=\"350\" cy=\"290\" r=\"12\"/><rect x=\"337\" y=\"303\" width=\"26\" height=\"56\" rx=\"6\"/>\n<circle cx=\"400\" cy=\"292\" r=\"12\"/><rect x=\"387\" y=\"305\" width=\"26\" height=\"54\" rx=\"6\"/>\n</g>\n<g fill=\"#b33a3a\"><rect x=\"252\" y=\"246\" width=\"24\" height=\"10\"/><rect x=\"290\" y=\"248\" width=\"24\" height=\"10\"/></g>\n<text x=\"608\" y=\"404\" font-size=\"18\" fill=\"#f08a2a\" text-anchor=\"end\" font-family=\"'Courier New', monospace\" font-weight=\"bold\">99 1 17</text>\n</svg></div>\n<div class=\"scan\" style=\"margin-top:12px;padding:14px 18px;\">\n<div style=\"font-size:12px;color:#7a6a48;\">（写真の裏面）</div>\n<div class=\"hand\" style=\"font-size:16px;line-height:1.9;\">\n1999.1.17 東湖 高校二年二組<br>\n後列左から：趙鵬 劉洋 周婷 宋知遠 王磊 馬俊 蘇芮 孫倩<br>\n前列左から：何蔓 陳小雨 李静 （もう一人は不鮮明） 林晩<br>\n周婷曰く「これからはここに集合ね。『いつもの場所』って呼ぼう」。</div>\n<div class=\"hand\" style=\"font-size:13px;color:#555;text-align:right;\">——撮影：許嘉</div></div><section class=\"i18n-notes\"><p>写真内の看板：东湖公园＝東湖公園、北岸＝北岸、危险＝危険。日付表示：99 1 17。</p></section>",
   "file.c3_ticket.caption": "半券.jpg —— 東湖スケート場の入場券。裏面は別の画像として保存されている。",
-  "file.c3_ticket.props": {
-    "備考": "裏面の画像は隠しファイルにした。誰かにパソコンを貸したとき、見られたくない。"
-  },
+  "file.c3_ticket.props": {"備考":"裏面の画像は隠しファイルにした。誰かにパソコンを貸したとき、見られたくない。"},
   "file.c3_ticket.html": "<div class=\"scan\" style=\"width:420px;margin:20px auto;padding:0;font-family:SimSun,'Songti SC',serif;border:2px dashed #8a6b42;\">\n<div style=\"display:flex;\">\n<div style=\"flex:3;padding:12px 14px;border-right:2px dashed #8a6b42;\">\n<div style=\"font-size:12px;\">梧城市東湖公園管理事務所</div>\n<div style=\"font-size:20px;font-weight:bold;letter-spacing:3px;margin:4px 0;\">屋外スケート場 入場券</div>\n<div style=\"font-size:13px;\">大人 料金：3元 当日限り有効</div>\n<div style=\"font-size:12px;margin-top:6px;\">氷上の危険区域は立入厳禁 靴の貸出は別料金</div>\n<div class=\"mono\" style=\"font-size:13px;margin-top:6px;color:#8b1e1e;\">No. 0047521</div></div>\n<div style=\"flex:1;padding:12px 8px;text-align:center;font-size:12px;\">半券<br><br><span class=\"stamp\" style=\"font-size:13px;\">1999.01.17</span></div>\n</div></div>",
   "file.c3_ticket_back.onOpen.toast": "半券の裏面は林晩の筆跡だ。",
   "file.c3_ticket_back.caption": "半券_裏面.jpg",
@@ -225,9 +224,9 @@ Y2K.lang("ja", {
   "thread.1602.posts.4.html": "……うん。メモしておくね。",
   "thread.1605.title": "千禧ネットカフェ、冬休みの徹夜料金発表！！",
   "thread.1605.posts.0.html": "冬休みの徹夜プラン、夜10時から朝8時まで10元！！<br>3号個室は4台つながってるから、スタークラフトの2v2なら最強。<br>俺の名前を出しても割引はないけど、サイダーをもう1本くれるぞ。",
-  "thread.1605.posts.1.html": "お前の母ちゃん知ってんの",
-  "thread.1605.posts.2.html": "俺の母ちゃんは、お前んちで復習してると思ってる",
-  "thread.1605.posts.3.html": "？？？じゃあ俺の母ちゃんは俺がどこにいると思ってんだ",
+  "thread.1605.posts.1.html": "まだ期末試験も終わってないぞ！！",
+  "thread.1605.posts.2.html": "だから冬休みの話だって。",
+  "thread.1605.posts.3.html": "……じゃあ俺も。",
   "thread.1605.posts.4.html": "千禧ネットカフェの「千禧」の電飾、半分壊れてて、夜は「千口ネットカフェ」に見える",
   "thread.1607.title": "ティンティン、会いたいよ",
   "thread.1607.posts.0.html": "今日、引き出しを片づけてたら、借りてたピンクのペンが出てきた。<br>2000年になってから返せばいいって言ったよね。<br>ずっと隣の席だったから、今でも授業中につい右を見ちゃう。<br>あなたの板は私が見てる。勝手なことは言わせないから。",
@@ -273,7 +272,7 @@ Y2K.lang("ja", {
   "thread.1625.posts.0.html": "今日は2月1日、7月7日まであと157日。<br>今年はうるう年で2月は29日まで。おまけの1日も復習できるなんて、ありがたいね。",
   "thread.1625.posts.1.html": "計算したけど、確かに157日だ。",
   "thread.1625.posts.2.html": "157日、毎日ゲームを1時間減らせば157時間。（劉洋、見たら返事すること）",
-  "thread.1625.posts.3.html": "読んだけど返事しない",
+  "thread.1625.posts.3.html": "通りすがり。見てない。",
   "thread.1628.title": "辰年、おめでとう！！ BBS全員に年始の挨拶",
   "thread.1628.posts.0.html": "0時ちょうど！！ 新千年最初の春節！！<br>書き込み王から、みんなにお年始！ 辰年も縁起よく、全員合格！！",
   "thread.1628.posts.1.html": "あけおめ！ お年玉の使い道は決まった。全部、千禧ネットカフェに寄付する。",
@@ -330,7 +329,7 @@ Y2K.lang("ja", {
   "thread.1649.title": "千年虫について、一度だけ言う",
   "thread.1649.posts.0.html": "俺は千年虫じゃない。言っても無駄なのはわかっている。<br>二回分のサーバーログは、すでに〔己经〕全部警察に渡した。<br>「千年虫」名義のサイト内メールが来たり、夜に一人で来るよう呼び出されたりしたら、行くな。先生か警察に知らせてほしい。俺でもいい。<br>夜は一人で歩かないこと。<br>この投稿への返信は受け付けない。",
   "thread.1652.title": "【転載】生活指導部より：夜の自習後は連れ立って帰ること",
-  "thread.1652.posts.0.html": "生活指導部からのお知らせ：<br>最近は気温が上がり、東湖の氷が解け始めています。生徒が氷の上に乗ることを厳禁します。<br>夜の自習後は連れ立って帰り、一人で外に残らないでください。<br>知らない人からの連絡や、不審な呼び出しを受けたら、すぐに担任に報告してください。<br>——学習係 陳小雨より転載",
+  "thread.1652.posts.0.html": "（顧先生に頼まれてBBSに転載）<br><br>通　知<br><br>最近の気温上昇に伴い、東湖の氷が解け始めています。生徒の安全確保のため、以下のとおり通知します。<br>一、氷上への立ち入りを厳禁とする。<br>二、夜の自習後は連れ立って帰り、一人で外に残らないこと。<br>三、知らない人からの連絡や不審な呼び出しは、速やかに担任へ報告すること。<br>以上、通知いたします。<br><br>梧城市第七中学 生活指導部<br>2000年2月",
   "thread.1652.posts.1.html": "男子がグループごとに女子を送ろう。俺が当番表を作る。今夜から。",
   "thread.1652.posts.2.html": "放送室の人は朝6時半に来ないといけないんだけど、朝も誰か一緒に来てくれないかな……",
   "thread.1652.posts.3.html": "朝は私が一緒に行きます。家が学校に近いので。",
@@ -434,7 +433,7 @@ Y2K.lang("ja", {
   "gx.c3_gx_0109_leilei.lines.1.text": "試験はまだ。十七日から",
   "gx.c3_gx_0109_leilei.lines.2.text": "終わったら千禧ネットカフェで徹夜しようぜ！ 劉洋が3号個室取った",
   "gx.c3_gx_0109_leilei.lines.3.text": "行かない。サーバーのバックアップがある",
-  "gx.c3_gx_0109_leilei.lines.4.text": "一生サーバーと暮らしてろ T_T",
+  "gx.c3_gx_0109_leilei.lines.4.text": "バックアップ、バックアップ、そればっかりだな T_T",
   "gx.c3_gx_0109_leilei.lines.5.text": "そうだ、おしゃべり広場に広告がある。「2000年問題防護カード」とかいうの、1枚50元だって。消しといて",
   "gx.c3_gx_0109_leilei.lines.6.text": "消した",
   "gx.c3_gx_0109_leilei.lines.7.text": "仕事早い！！",
@@ -591,50 +590,13 @@ Y2K.lang("ja", {
   "seg|票根_背面.jpg": "半券_裏面.jpg",
   "seg|调查": "調査",
   "seg|鸽讯": "鳩信",
-  "puzzle.c3_p_card.answers+": [
-    "qiannianchongzhidaoshiwomensangexiaoxin",
-    "千年虫は私たち三人だと知っている気をつけて",
-    "千年虫は僕たち三人だと知っている気をつけろ",
-    "千年虫は私たち三人のことを知っている気をつけて"
-  ],
-  "puzzle.c3_p_repair.fields.1.answers+": [
-    "2000年2月13日"
-  ],
-  "puzzle.c3_p_y2kmail.answers+": [
-    "1900年2月12日"
-  ],
-  "puzzle.c3_p_seat.answers+": [
-    "蘇芮",
-    "小芮",
-    "surui"
-  ],
-  "puzzle.c3_p_oldplace.answers+": [
-    "北岸の柳の下",
-    "東湖北岸の柳の下",
-    "東湖の北岸の柳の下",
-    "beianliushuxia"
-  ],
-  "puzzle.c3_p_jys.answers+": [
-    "コンピュータ準備室",
-    "準備室",
-    "実験棟二階コンピュータ準備室",
-    "jiaoyanshi"
-  ],
-  "puzzle.c3_p_seat.near+": {
-    "陳小雨": "彼女が記名したのは一時間目。投稿されたのは何時だろう？",
-    "宋知遠": "彼が使っていたのはJF-06。"
-  },
-  "puzzle.c3_p_oldplace.near+": {
-    "東湖": "東湖は広い。どの辺りだろう？",
-    "東湖北岸": "もう少し具体的に。北岸のどこだろう？",
-    "スケート場": "スケート場は広い。クラスの皆はどこに集まった？",
-    "東湖スケート場": "スケート場は広い。クラスの皆はどこに集まった？"
-  },
-  "puzzle.c3_p_jys.near+": {
-    "パソコン室": "パソコン室のパソコン名は、すべてJF-xx。",
-    "実験棟": "実験棟のどの部屋？",
-    "実験棟二階": "二階のどの部屋？",
-    "図書館": "図書館のパソコンはTSG-01。",
-    "校長室": "校長室のパソコンはXZS-01。"
-  }
+  "puzzle.c3_p_card.answers+": ["qiannianchongzhidaoshiwomensangexiaoxin","千年虫は私たち三人だと知っている気をつけて","千年虫は僕たち三人だと知っている気をつけろ","千年虫は私たち三人のことを知っている気をつけて"],
+  "puzzle.c3_p_repair.fields.1.answers+": ["2000年2月13日"],
+  "puzzle.c3_p_y2kmail.answers+": ["1900年2月12日"],
+  "puzzle.c3_p_seat.answers+": ["蘇芮","小芮","surui"],
+  "puzzle.c3_p_oldplace.answers+": ["北岸の柳の下","東湖北岸の柳の下","東湖の北岸の柳の下","beianliushuxia"],
+  "puzzle.c3_p_jys.answers+": ["コンピュータ準備室","準備室","実験棟二階コンピュータ準備室","jiaoyanshi"],
+  "puzzle.c3_p_seat.near+": {"陳小雨":"彼女が記名したのは一時間目。投稿されたのは何時だろう？","宋知遠":"彼が使っていたのはJF-06。"},
+  "puzzle.c3_p_oldplace.near+": {"東湖":"東湖は広い。どの辺りだろう？","東湖北岸":"もう少し具体的に。北岸のどこだろう？","スケート場":"スケート場は広い。クラスの皆はどこに集まった？","東湖スケート場":"スケート場は広い。クラスの皆はどこに集まった？"},
+  "puzzle.c3_p_jys.near+": {"パソコン室":"パソコン室のパソコン名は、すべてJF-xx。","実験棟":"実験棟のどの部屋？","実験棟二階":"二階のどの部屋？","図書館":"図書館のパソコンはTSG-01。","校長室":"校長室のパソコンはXZS-01。"},
 });

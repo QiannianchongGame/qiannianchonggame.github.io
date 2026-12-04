@@ -1,10 +1,6 @@
-// English localization. Original Chinese typing clues and evidence are retained with translations.
-Y2K.lang("en", {
-  "file.c5_f_letter.props": {
-    "Author": "xujia",
-    "Created with": "WordPad",
-    "Created": "2000-04-04 22:39"
-  },
+// Updated translations for the 2026-12-04 source revision.
+Y2K.lang('en', {
+  "file.c5_f_letter.props": {"Author":"xujia","Created with":"WordPad","Created":"2000-04-04 22:39"},
   "file.c5_f_letter.html": "<p>对不起。</p>\n<p>我是千年虫。</p>\n<p>周婷、宋知远、苏芮，都是我做的。去年五月那个帖子是他们三个写的，是他们害死了林晚。没有人替她说话，所以我替她报了仇。</p>\n<p>现在一切都以经结束了。我很累，在也不想这样下去了。</p>\n<p>爸，妈，对不起。</p>\n<p>许嘉</p><hr><div class=\"faded\"><p>Translation (the original Chinese words are retained in brackets):</p><p>I am sorry.</p><p>I am the Millennium Bug.</p><p>I did it: Zhou Ting, Song Zhiyuan, Su Rui. Those three wrote the post last May. They caused Lin Wan’s death. Nobody spoke for her, so I avenged her.</p><p>Now it is all already〔以经〕 over. I am tired. I don't want to go on like this anymore〔在也〕.</p><p>Dad, Mom, I am sorry.</p><p>Xu Jia</p></div>",
   "file.c5_f_handover.text": "Under the Wutong Tree — Handover Notes (Draft)\n\nI'll be leaving after the college entrance exams. Someone has to run the BBS. These notes are for the next sysop.\n\n1. The server is Machine No. 3 in the computer lab. Do not shut it down or reinstall the system. All data is in C:\\Program Files\\WTBBS\\DATA.\n2. Off-campus dial-up〔拔号〕 users connect through Wucheng Information Port. Their IPs begin with 61.153. If too many people dial in〔拔号〕, it slows down. That's normal.\n3. I'll give the sysop password to Mr. Han before I leave.\n4. Back up DATA to a floppy disk every Sunday evening. The disks are in the left-hand drawer of the teacher's desk in the lab.\n5. Version 1.3 is already〔己经〕 fairly stable. A few TODOs remain. See the development log.\n6. If the school buys a new server in future〔末来〕, you can copy the data straight over. The format is simple; I've written instructions.\n7. Don't ban Leilei from Chatterbox. He'll just register another account and come back.\n\nStill haven't decided who to hand it over to.",
   "file.c5_f_imestat.text": "3.25, night\n\nThe Millennium Bug’s third post (3.20, 22:31):\n“The third. No one will lie again〔不会在有人说谎了〕.”\n\nThe 在 should be 再. This is a homophone error. Selecting a Pinyin candidate could explain it, but a Wubi user might misremember a word, switch methods, or copy an error.\n\nIn my Wubi writing, I more often confuse similar shapes or make decomposition and keying errors.\nI keep typing 〔己经〕, 〔末来〕, 〔拔号〕 myself. The shapes are similar; the sounds are not.\n\nPinyin users are a starting point, not an identification from one typo.\nI listed frequent posters, using their typos and what I’ve seen in the lab:\n\nID          Input method     Typical errors                 Notes\n---------------------------------------------------------------------\njia         Wubi 86          shape: 己/已 末/未 拔/拨       me\nhanli       Wubi 86          shape, rare                    Mr. Han\nmajun       Wubi             shape: 未/末                   learned from me\nleilei      Smart ABC        homophones: 的/地/得\nliuyang     Smart ABC        homophones: 那/哪 做/作\nxiaoyu      Smart ABC        almost none                    checks three times\nzhaopeng    full Pinyin      homophones: 象/像\nsunqian     full Pinyin      homophones: 他/她\nlijing      Smart ABC        homophones: 的/得\ntingting    full Pinyin      homophones; 偶 deliberate      deceased\nyuanfang    double Pinyin    almost none                    deceased\nxiaorui     Smart ABC        homophones: 做/作              deceased\nwanfeng     MS Pinyin        almost none                    last June\nqingman     ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒\n\n(312 bytes after this line could not be recovered.)\n\n—— Chinese original ——\n3.25 夜\n\n千年虫第三个帖子（3.20 22:31）：\n「第三个。不会在有人说谎了。」\n\n\"不会在有人说谎了\"——应该是\"再\"。\n这是同音错字。用拼音打 zai 时，可能手快选了\"在\"。五笔的编码不同，但也不能排除记错字、换输入法或抄录。\n\n我用五笔时更常见的是另一类错字：字形相近，或拆字、按键出了错。\n比如我自己老打\"己经\"\"末来\"\"拔号\"。看着像，读音不一样。\n\n所以先从拼音用户里找线索，不能仅凭一个错字认人。\n我把站上常发帖的人统计了一下（看他们帖子里的错字，加上平时在机房看到的）：\n\nID          输入法          常见错字                    备注\n---------------------------------------------------------------------\njia         五笔86          形近（己/已 末/未 拔/拨）     我自己\nhanli       五笔86          形近，很少                   韩老师\nmajun       五笔            形近（未/末）                跟我学的\nleilei      智能ABC         同音（的地得一律\"的\"）\nliuyang     智能ABC         同音（那/哪 做/作）\nxiaoyu      智能ABC         几乎不错                     检查三遍才发\nzhaopeng    全拼            同音（象/像）\nsunqian     全拼            同音（他/她）\nlijing      智能ABC         同音（的/得）\ntingting    全拼            同音（\"偶\"是故意的）          已故\nyuanfang    双拼            几乎不错                     已故\nxiaorui     智能ABC         同音（做/作）                已故\nwanfeng     微软拼音        几乎不错                     去年六月\nqingman     ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒\n\n（本行之后 312 字节无法恢复）",
@@ -12,9 +8,7 @@ Y2K.lang("en", {
   "file.c5_f_n0402.text": "4.2\n\nWent back to the guard's office. Mr. Zhang remembered something. Last week he saw half a sheet in the wastepaper basket by the door. Recognized it from the register on the wall, picked it up and tucked it into his duty log. Forgot to tell me.\nThe torn-off half of the key register's third row.\n\nThe name on it belongs to the same person as 820916.\n\nDidn't put it back. Tucked it into my physics homework book.\nWant to talk to her before anyone else sees it.\n\nWent through last December's files again.\n12.23: traced the post to JF-07 and checked the computer lab's usage register.\nOn Christmas night, I told someone the three names on PigeonChat.\nOnly one person.\n\nSix days later, Zhou Ting died beneath the water tower.\n\nAt the time, I thought she needed to know.\n\nI haven't deleted that chat. Even if it's deleted in PigeonChat, GXBAK keeps another copy. The backup folder is hidden.",
   "file.c5_f_n0403.text": "4.3\n\nArranged to meet her tomorrow night in the computer lab. She said she'd come.\nThe whole year is going to the martyrs' cemetery tomorrow afternoon. Evening self-study is cancelled. No one else will be in the lab.\n\nI want her to come forward herself. Turning yourself in is different from being caught.\n\nI'll put everything away tomorrow afternoon first. If we can't come to an agreement, at least it'll still be there.",
   "file.c5_f_n0404.text": "4.4 16:31\n\nDone.\nThe password is not on this computer.",
-  "file.c5_f_diary.props": {
-    "Notes": "Lin Wan's diary, page 9, 1998.11.2 (Mr. Han gave it to me for safekeeping)"
-  },
+  "file.c5_f_diary.props": {"Notes":"Lin Wan's diary, page 9, 1998.11.2 (Mr. Han gave it to me for safekeeping)"},
   "file.c5_f_diary.caption": "Scan: page 9 of Lin Wan's diary (November 2, 1998). Scanned by Xu Jia on 2000-04-01.",
   "file.c5_f_diary.html": "<div class=\"photo\"><svg viewBox=\"0 0 640 420\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect width=\"640\" height=\"420\" fill=\"#d9d2bf\"/>\n<rect x=\"70\" y=\"20\" width=\"500\" height=\"380\" fill=\"#f6f0dc\" stroke=\"#bfb393\"/>\n<g stroke=\"#b8c7d9\" stroke-width=\"1\">\n<line x1=\"80\" y1=\"80\" x2=\"560\" y2=\"80\"/><line x1=\"80\" y1=\"120\" x2=\"560\" y2=\"120\"/><line x1=\"80\" y1=\"160\" x2=\"560\" y2=\"160\"/>\n<line x1=\"80\" y1=\"200\" x2=\"560\" y2=\"200\"/><line x1=\"80\" y1=\"240\" x2=\"560\" y2=\"240\"/><line x1=\"80\" y1=\"280\" x2=\"560\" y2=\"280\"/>\n<line x1=\"80\" y1=\"320\" x2=\"560\" y2=\"320\"/><line x1=\"80\" y1=\"360\" x2=\"560\" y2=\"360\"/></g>\n<line x1=\"120\" y1=\"25\" x2=\"120\" y2=\"395\" stroke=\"#e3a3a3\" stroke-width=\"1\"/>\n<g font-family=\"KaiTi, STKaiti, serif\" fill=\"#2b2b4a\" font-size=\"20\">\n<text x=\"130\" y=\"72\">1998年11月2日　晴</text>\n<text x=\"130\" y=\"112\">今天在学校的BBS上注册了，叫\"晚风\"。</text>\n<text x=\"130\" y=\"152\">站长（就是那个打字很快的许嘉）说，</text>\n<text x=\"130\" y=\"192\">密码千万别用自己的生日。</text>\n<text x=\"130\" y=\"232\">我没有用。</text>\n<text x=\"130\" y=\"272\">我的密码是我最好的朋友的生日。</text>\n<text x=\"130\" y=\"312\">她要是知道了，大概会笑我。</text>\n<text x=\"130\" y=\"352\" fill=\"#77748a\" text-decoration=\"line-through\">傍晚的风从操场那边</text>\n</g>\n<text x=\"548\" y=\"392\" font-family=\"SimSun, serif\" font-size=\"14\" fill=\"#8a8170\" text-anchor=\"end\">9</text>\n</svg></div>\n<section class=\"i18n-notes\"><p>English transcript of the Chinese original: November 2, 1998. Clear.</p><p>I registered on the school BBS today, as \"Evening Breeze.\"<br>The sysop (Xu Jia, the one who types so fast) said never to use my own birthday as a password.<br>I didn't.<br>My password is my best friend's birthday.<br>If she knew, she would probably laugh at me.</p><p><s>The evening wind, from the far side of the field</s></p></section>",
   "file.c5_f_gxini.text": "[GXBAK]\n; PigeonChat automatic chat backup  by xujia 1999.11\n; PigeonChat 2.0 keeps only one copy of the chat history. Delete it and it's gone. Wrote this to save an extra copy after every conversation\nEnable=1\nPath=C:\\Program Files\\鸽讯\\backup\nHidden=1\nMode=append\n; Deleting a chat in PigeonChat only marks the corresponding segment here as \"Deleted\". The data remains and can be restored\n; See backup\\说明.txt for recovery instructions",
@@ -26,9 +20,7 @@ Y2K.lang("en", {
   "file.c5_f_bbsdatanote.text": "DATA folder notes (for myself)\n\nBOARDS.MDB   Posts\nUSERS.MDB    Users (passwords encrypted from version 1.3)\nLOGIN.LOG    Login log\nMAIL.MDB     BBS mail\nUSER.BAK     User backup from 1.2. Plaintext passwords!!\n             Keep forgetting to delete it. Make it hidden for now. Deal with it later.",
   "file.c5_f_userbak.text": "WTBBS 1.2 USERDATA BACKUP   1999-09-30 23:58\n# Format: id|password|nickname|registration date\n# Administrative accounts (sysop, jia) are not included in this backup\n\ntingting|▒▒▒▒▒▒▒▒|Tingting|1998-10-15\nyuanfang|▒▒▒▒▒▒▒▒▒▒▒|Faraway|1998-10-10\nleilei|▒▒▒▒▒▒|Leilei|1998-10-08\nxiao▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒\nzhaopeng|lanqiu23|Dapeng|1998-10-09\nwanfeng|820916|Evening Breeze|1998-11-02\nqingman|▒▒▒▒▒▒▒▒▒|Green Vine|1998-11-05\nliu▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒\nhanli|▒▒▒▒▒▒▒|Mr. Han|1998-10-08\n▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒(damaged sectors)",
   "file.c5_f_recent.text": "Shortcut: Qingming\nTarget: C:\\WINDOWS\\SYSTEM\\QM0404\\清明.zip\nLast accessed: 2000-04-04 16:21\n\n(Target folder attribute: Hidden)",
-  "file.c5_f_zip.props": {
-    "Notes": "The password is in her last poem. The key is in Dad's pager."
-  },
+  "file.c5_f_zip.props": {"Notes":"The password is in her last poem. The key is in Dad's pager."},
   "file.c5_f_zip.zip.comment": "The password is in her last poem. The key is in Dad's pager.",
   "file.c5_f_zip.zip.entries.0": "To Whoever Reads This.txt",
   "file.c5_f_zip.zip.entries.2": "To Evening Breeze.txt",
@@ -163,7 +155,7 @@ Y2K.lang("en", {
   "item.c5_it_clip.name": "Two newspaper clippings",
   "item.c5_it_clip.html": "<div class=\"scan\" style=\"font-size:13px;line-height:1.8\">\n<p><b>[School notice] Wucheng No. 7 High: the death of Xu Jia, Senior Three, Class 2</b>　April 5, 2000</p>\n<p>On the morning of April 5, Xu Jia of Senior Three, Class 2 was found dead in the lab building computer lab. Police are investigating. Staff and students must not believe or spread rumours, or discuss the matter on the campus BBS or elsewhere. Under the Wutong Tree is suspended immediately, and the server will be sealed and retained by police.</p>\n<p>Final-year classes continue normally. A counsellor is on duty every afternoon on the administration building’s third floor.</p>\n<hr>\n<p><b>Wucheng Evening News · April 13, 2000 · Page 3</b></p>\n<p><b>Investigation into No. 7 High student deaths concludes</b></p>\n<p>The city police state that final-year student Xu Jia caused the three earlier student deaths at No. 7 High and took a fatal overdose on campus on the night of April 4. Police say he posted as “the Millennium Bug” on the campus network and played an unusual recording through the school radio on March 21… The case was closed yesterday.</p>\n<p>A school representative says mental-health education and campus network management will be strengthened.</p>\n</div>",
   "item.c5_it_keyhalf.name": "Torn half of the key register",
-  "item.c5_it_keyhalf.html": "<div class=\"photo\"><svg viewBox=\"0 0 640 300\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect width=\"640\" height=\"300\" fill=\"#3b4a6b\"/>\n<rect x=\"40\" y=\"30\" width=\"560\" height=\"240\" fill=\"#2e3c5a\"/>\n<text x=\"56\" y=\"56\" font-family=\"SimSun, serif\" font-size=\"14\" fill=\"#c9d3e8\">物理　高三（2）　许嘉</text>\n<polygon points=\"120,100 560,100 560,190 120,190 132,178 116,166 130,154 114,142 129,130 115,118 127,106\" fill=\"#f1e9d0\"/>\n<g stroke=\"#9a8f74\" stroke-width=\"1\"><line x1=\"120\" y1=\"100\" x2=\"560\" y2=\"100\"/><line x1=\"120\" y1=\"190\" x2=\"560\" y2=\"190\"/>\n<line x1=\"200\" y1=\"100\" x2=\"200\" y2=\"190\"/><line x1=\"380\" y1=\"100\" x2=\"380\" y2=\"190\"/><line x1=\"470\" y1=\"100\" x2=\"470\" y2=\"190\"/></g>\n<g font-family=\"KaiTi, STKaiti, serif\" fill=\"#1d2a55\" font-size=\"22\">\n<text x=\"140\" y=\"152\">何蔓</text>\n<text x=\"215\" y=\"152\">计算机课代表</text>\n<text x=\"425\" y=\"152\" text-anchor=\"middle\" font-size=\"16\" fill=\"#8a8170\">（空）</text>\n<text x=\"515\" y=\"152\" text-anchor=\"middle\" font-size=\"20\">何蔓</text>\n</g>\n<g font-family=\"SimSun, serif\" fill=\"#8a8170\" font-size=\"11\" text-anchor=\"middle\">\n<text x=\"160\" y=\"118\">领用人</text><text x=\"290\" y=\"118\">职务 / 事由</text><text x=\"425\" y=\"118\">归还日期</text><text x=\"515\" y=\"118\">签字</text>\n</g>\n<text x=\"320\" y=\"240\" font-family=\"SimSun, serif\" font-size=\"13\" fill=\"#c9d3e8\" text-anchor=\"middle\">（夹在作业本第 37、38 页之间。左边是撕口。）</text>\n</svg></div>\n<p style=\"font-size:13px\">Photograph taken by Xu Ning. The torn edge on the left matches the tear in the third row of the key register from Chapter 4. Together, the third row reads: lab building entrance, second-floor computer staff room — 1999.9.6 — Borrower: <b>He Man</b> — Role: <b>computer class rep</b> — Date returned: blank — Signature: He Man.</p>\n<section class=\"i18n-notes\"><p>English transcript of the photograph: Physics — Senior Three, Class 2 — Xu Jia. Borrower: He Man. Role / purpose: computer class rep. Date returned: (blank). Signature: He Man.</p><p>(Tucked between pages 37 and 38 of the homework book. The left edge is torn.)</p></section>",
+  "item.c5_it_keyhalf.html": "<div class=\"photo\"><svg viewBox=\"0 0 640 300\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect width=\"640\" height=\"300\" fill=\"#3b4a6b\"/>\n<rect x=\"40\" y=\"30\" width=\"560\" height=\"240\" fill=\"#2e3c5a\"/>\n<text x=\"56\" y=\"56\" font-family=\"SimSun, serif\" font-size=\"14\" fill=\"#c9d3e8\">物理　高三（2）　许嘉</text>\n<polygon points=\"120,100 560,100 560,190 120,190 132,178 116,166 130,154 114,142 129,130 115,118 127,106\" fill=\"#f1e9d0\"/>\n<g stroke=\"#9a8f74\" stroke-width=\"1\"><line x1=\"120\" y1=\"100\" x2=\"560\" y2=\"100\"/><line x1=\"120\" y1=\"190\" x2=\"560\" y2=\"190\"/>\n<line x1=\"200\" y1=\"100\" x2=\"200\" y2=\"190\"/><line x1=\"380\" y1=\"100\" x2=\"380\" y2=\"190\"/><line x1=\"470\" y1=\"100\" x2=\"470\" y2=\"190\"/></g>\n<g font-family=\"KaiTi, STKaiti, serif\" fill=\"#1d2a55\" font-size=\"22\">\n<text x=\"140\" y=\"152\">何蔓</text>\n<text x=\"215\" y=\"152\">计算机课代表</text>\n<text x=\"425\" y=\"152\" text-anchor=\"middle\" font-size=\"16\" fill=\"#8a8170\">（空）</text>\n<text x=\"515\" y=\"152\" text-anchor=\"middle\" font-size=\"20\">何蔓</text>\n</g>\n<g font-family=\"SimSun, serif\" fill=\"#8a8170\" font-size=\"11\" text-anchor=\"middle\">\n<text x=\"160\" y=\"118\">领用人</text><text x=\"290\" y=\"118\">职务 / 事由</text><text x=\"425\" y=\"118\">归还日期</text><text x=\"515\" y=\"118\">签字</text>\n</g>\n<text x=\"320\" y=\"240\" font-family=\"SimSun, serif\" font-size=\"13\" fill=\"#c9d3e8\" text-anchor=\"middle\">（夹在作业本第 37、38 页之间。左边是撕口。）</text>\n</svg></div>\n<p style=\"font-size:13px\">Photograph taken by Xu Ning. The torn edge on the left matches the tear in the third row of the key register scanned by Xu Jia. Together, the third row reads: lab building entrance, second-floor computer staff room — 1999.9.6 — Borrower: <b>He Man</b> — Role: <b>computer class rep</b> — Date returned: blank — Signature: He Man.</p>\n<section class=\"i18n-notes\"><p>English transcript of the photograph: Physics — Senior Three, Class 2 — Xu Jia. Borrower: He Man. Role / purpose: computer class rep. Date returned: (blank). Signature: He Man.</p><p>(Tucked between pages 37 and 38 of the homework book. The left edge is torn.)</p></section>",
   "puzzle.c5_p_typo.title": "The Errors in the Note",
   "puzzle.c5_p_typo.prompt": "There are two mistyped words in Sorry.doc (对不起.doc).<br>Enter the two Chinese words <b>actually typed</b> in the note, in order. You can use the Chinese characters or pinyin without tone marks.",
   "puzzle.c5_p_typo.placeholder": "First error, second error",
@@ -217,7 +209,7 @@ Y2K.lang("en", {
   "puzzle.c5_p_bday.near.宋知远": "Song Zhiyuan's is March 8.",
   "puzzle.c5_p_bday.near.苏芮": "Su Rui's is April 20.",
   "puzzle.c5_p_bday.hints.0": "820916 → September 16, 1982. Whose birthday did Lin Wan use as her password? Read her diary scan in the photos folder.",
-  "puzzle.c5_p_bday.hints.1": "The class directory from Chapter 1 lists everyone's birthday.",
+  "puzzle.c5_p_bday.hints.1": "The class directory compiled by Xu Jia lists everyone’s birthday.",
   "puzzle.c5_p_bday.hints.2": "Answer: He Man (1982-09-16).",
   "puzzle.c5_p_bday.solvedText": "The password is He Man’s birthday. The February 14 operator knew it, but she may not be the only person who did.",
   "puzzle.c5_p_night.title": "The Night of April 4",
@@ -247,7 +239,7 @@ Y2K.lang("en", {
   "puzzle.c5_p_lie2.options.4": "Xu Jia's input-method table",
   "puzzle.c5_p_lie2.options.5": "USER.BAK: wanfeng's password",
   "puzzle.c5_p_lie2.hints.0": "Read item 3 of the Statement of Findings Xu Ning sent.",
-  "puzzle.c5_p_lie2.hints.1": "Unpublished details warrant questions. Friends may have seen the old label, and others had scene access. Establish what she knew and how.",
+  "puzzle.c5_p_lie2.hints.1": "The other source is in He Man’s messages. When she mentioned the radio station that morning, she brought up the tape.",
   "puzzle.c5_p_lie2.hints.2": "Answer: the Statement of Findings (not released publicly) + He Man's October 31 message.",
   "puzzle.c5_p_lie2.solvedText": "She knows an unpublished detail. Hearsay or old memories remain possible; ask how she knew it was in the player that night.",
   "board.c5_final.title": "Qingming",
@@ -281,7 +273,7 @@ Y2K.lang("en", {
   "board.c5_final.hints.2": "Motive: after Lin Wan died, everyone at school said the post had driven her to it. Xu Jia's 4.3 note: \"I want her to come forward herself. Turning yourself in is different from being caught.\"",
   "board.c5_final.solvedText": "Several leads point to He Man, but the full events remain unverified. Preserve the image, messages and sources; seek the originals and arrange submission to police with Xu Ning.",
   "note.c5_n_start.text": "He Man began by asking me to look for \"encrypted files\" and \"archives that won't open.\" Today I recovered Xu Jia's files from March and April, including the night of April 4.",
-  "note.c5_n_xuning.text": "Xu Ning: before going out on Qingming afternoon, Xu Jia said he was meeting a friend that night. Her father Xu Guoping left a folder containing the police Statement of Findings, a copy of the visitor register, and newspaper clippings.",
+  "note.c5_n_xuning.text": "Xu Ning: on Qingming afternoon, Xu Jia returned from the cemetery and said he would not be home for dinner because he was meeting a friend. Her father Xu Guoping left several folders containing the police Statement of Findings, a copy of the visitor register, and newspaper clippings.",
   "note.c5_n_report.text": "Statement of Findings: Xu Jia died from sleeping medication, estimated time 22:00—24:00 on April 4. One milk-tea cup; source of the drug unknown. The note was typed in WordPad on Machine No. 3. Su Rui's case: the tape label read \"晚风\" (Evening Breeze), handwritten. <b>This detail was not released publicly.</b> The guard saw a girl claiming to be the computer class rep take <b>two cups</b> of milk tea upstairs.",
   "note.c5_n_gate.text": "Visitor register: 20:30, a girl claiming to be the computer class rep, delivering homework floppy disks to the computer lab. Illegible signature; no departure time.",
   "note.c5_n_letter.text": "Sorry.doc on the desktop: saved 2000-04-04 22:47, author xujia. Read it carefully. There are typing errors.",
@@ -289,7 +281,7 @@ Y2K.lang("en", {
   "note.c5_n_fingerprint.text": "Xu Jia’s “fingerprint” post compares repeated errors across samples. Typing habits offer leads, not proof of authorship.",
   "note.c5_n_ime_table.text": "Xu Jia's 3.25 input-method table: no one is listed as \"再 → 在\". The qingman row is damaged.",
   "note.c5_n_ime.text": "The note’s homophone errors resemble Pinyin selection mistakes and differ from Xu Jia’s samples. Another typist is possible; compare visits, saves and deletions.",
-  "note.c5_n_typist.text": "The person who always types 在 for 再: Green Vine — He Man. Examples on the BBS: 〔在说一遍〕, 〔在做一遍〕, 〔明年在来看你〕; on the phone: 〔在联系〕, 〔在说吧〕.",
+  "note.c5_n_typist.text": "The person who always types 在 for 再: Green Vine — He Man. BBS: 〔在说一遍〕, 〔在做一遍〕, 〔明年在来看你〕; Gexun: 〔在见〕, 〔在说吧〕; phone: 〔在联系〕.",
   "note.c5_n_xmas.text": "Xu Jia, 4.2: on Christmas night, he told only one person the three names on PigeonChat. Zhou Ting died six days later. The chat is in GXBAK's hidden backup folder (see C:/Program Files/鸽讯/GXBAK.INI).",
   "note.c5_n_gxidx.text": "GXBAK.IDX records two conversations with 3101266 deleted at 2000-04-04 22:51. Segment 0164 has a damaged date; 0189 is overwritten. That falls within the estimated time-of-death interval; Xu Jia’s state at that minute is unknown.",
   "note.c5_n_gx1225.text": "1999-12-25 22:10: Xu Jia told Green Vine the names Su Rui, Song Zhiyuan and Zhou Ting. \"Only you.\" Green Vine: \"Don't tell anyone.\" \"I know what to do.\" He Man's claim that she only heard after Song Zhiyuan died was a lie.",
@@ -300,7 +292,7 @@ Y2K.lang("en", {
   "note.c5_n_keynote.text": "Xu Jia, 4.2: the guard found the torn half of the key register's third row in the wastepaper basket. Xu Jia kept it in his physics homework book. The name \"belongs to the same person as 820916.\" Ask Xu Ning whether the book is still there.",
   "note.c5_n_keyhalf.text": "The torn half completes the key register's third row: lab building entrance and second-floor computer staff room; issued 1999.9.6 to He Man, computer class rep; not returned.",
   "note.c5_n_lie1.text": "The half of the register Xu Ning found names He Man as the key holder and class computer rep. She could get into the staff room. Whether she knew how to use that computer or went in on the nights in question still needs other evidence.",
-  "note.c5_n_slip.text": "He Man: \"I keep dreaming about that tape marked Evening Breeze.\"",
+  "note.c5_n_slip.text": "He Man: “That tape marked Evening Breeze was spinning in the player. I keep dreaming about it.”",
   "note.c5_n_lie2.text": "He Man knows the label and describes the tape in the player. Ask her source; knowing the label alone cannot prove she placed it.",
   "note.c5_n_night.text": "April 4: 20:30, a girl claiming to be the computer class rep goes upstairs → 22:47, note saved → 22:51, PigeonChat records deleted. The guard did not record her leaving.",
   "note.c5_n_zip.text": "A Recent shortcut points to a hidden archive: C:/WINDOWS/SYSTEM/QM0404/清明.zip, created at 16:20 on April 4. Comment: \"The password is in her last poem. The key is in Dad's pager.\"",
@@ -316,7 +308,7 @@ Y2K.lang("en", {
   "thread.1800.posts.1.html": "My announcement: I'm never going to an internet cafe again.",
   "thread.1800.posts.2.html": "You two said the same thing last year.",
   "thread.1800.posts.3.html": "The first mock exam is next week… and you still have time for April Fools' Day?",
-  "thread.1800.posts.4.html": "You said the same last year. Say it again〔在说〕 and it won’t be funny.",
+  "thread.1800.posts.4.html": "Lei, you said that last year. Say it again〔在说〕 and it won’t be funny.",
   "thread.1800.posts.5.html": "Site rule number one still applies on April Fools' Day. Leilei, starting next week, no more than twenty chat posts a day.",
   "thread.1800.posts.6.html": "Have mercy, sysop!!!",
   "thread.1801.title": "[Notice] April 4 Qingming Cemetery Visit for Senior Three (Academic Affairs)",
@@ -333,13 +325,13 @@ Y2K.lang("en", {
   "thread.1802.posts.4.html": "The handover can wait until after the college entrance exams. Study first.",
   "thread.1803.title": "Millennium Internet Cafe April Special: 10 yuan all night",
   "thread.1803.posts.0.html": "Not an ad!! An honest recommendation!!<br>From April, Millennium Internet Cafe is 10 yuan all night (11 p.m. to 7 a.m.). New 17-inch monitors. Private room No. 3 is still mine.<br>Mentioning my name won't get you a discount, but the owner will throw in an extra bag of sunflower seeds.",
-  "thread.1803.posts.1.html": "Last time you said we'd get a Coke",
+  "thread.1803.posts.1.html": "Last time you said we’d get a soda.",
   "thread.1803.posts.2.html": "You're still going a week before the first mock exam?",
-  "thread.1804.title": "Bombed the first mock exam",
+  "thread.1804.title": "Bombed the weekly test",
   "thread.1804.posts.0.html": "Didn't finish the last big maths problem. Got four of the physics multiple-choice questions wrong.<br>Don't want to talk.",
-  "thread.1804.posts.1.html": "Hugs, Xiaoyu. It's only the first mock.",
+  "thread.1804.posts.1.html": "Hugs, Xiaoyu. It’s only a weekly test.",
   "thread.1804.posts.2.html": "Your bad result still beats my good one (not consolation, just a fact)",
-  "thread.1804.posts.3.html": "One mock exam does not decide anything. Just work through the problems you got wrong again〔在做〕.",
+  "thread.1804.posts.3.html": "One weekly test does not decide anything. Just work through the problems you got wrong again〔在做〕.",
   "thread.1805.title": "The message book for Su Rui is outside the radio station",
   "thread.1805.posts.0.html": "The teacher at the radio station says there's a message book by the downstairs entrance. Write anything you want to say to Su Rui. It goes to her parents on Saturday.<br><br>We all heard the broadcast that morning. The police said not to spread stories about the recording, so let's not discuss it on the BBS.<br>Let her have some peace.",
   "thread.1805.posts.1.html": "Yeah.",
@@ -400,57 +392,13 @@ Y2K.lang("en", {
   "seg|调查": "Investigation",
   "seg|输入法统计.txt": "Input Method Table.txt",
   "seg|鸽讯": "PigeonChat",
-  "puzzle.c5_p_typo.answers+": [
-    "yijing zaiye",
-    "zaiye yijing",
-    "yijingzaiye"
-  ],
-  "puzzle.c5_p_typist.answers+": [
-    "He Man",
-    "Green Vine",
-    "heman"
-  ],
-  "puzzle.c5_p_gxdate.answers+": [
-    "December 25 1999",
-    "25 December 1999",
-    "Christmas 1999",
-    "Christmas Day",
-    "1999-12-25"
-  ],
-  "puzzle.c5_p_bday.answers+": [
-    "He Man",
-    "Green Vine",
-    "heman"
-  ],
-  "puzzle.c5_p_night.fields.0.answers+": [
-    "20:30",
-    "8:30 pm",
-    "8:30 p.m."
-  ],
-  "puzzle.c5_p_night.fields.1.answers+": [
-    "22:47",
-    "10:47 pm",
-    "10:47 p.m."
-  ],
-  "puzzle.c5_p_night.fields.2.answers+": [
-    "22:51",
-    "10:51 pm",
-    "10:51 p.m."
-  ],
-  "puzzle.c5_p_typist.near+": {
-    "Xu Jia": "Xu Jia used Wubi; his errors were similar-looking characters.",
-    "Millennium Bug": "The Millennium Bug’s posts contain that mistake, but who is the Millennium Bug? Find a person who makes it.",
-    "the Millennium Bug": "The Millennium Bug’s posts contain that mistake, but who is the Millennium Bug? Find a person who makes it.",
-    "Wang Lei": "Leilei confused 的, 地 and 得.",
-    "Liu Yang": "Yangyang confused 那 and 哪.",
-    "Su Rui": "Su Rui died in March. The note was typed on the night of April 4.",
-    "Zhou Ting": "Zhou Ting died on Millennium Eve."
-  },
-  "puzzle.c5_p_bday.near+": {
-    "Lin Wan": "Lin Wan’s birthday is October 3, 1982.",
-    "Xu Jia": "Xu Jia's birthday is December 3, 1981.",
-    "Zhou Ting": "Zhou Ting's is July 7.",
-    "Song Zhiyuan": "Song Zhiyuan's is March 8.",
-    "Su Rui": "Su Rui's is April 20."
-  }
+  "puzzle.c5_p_typo.answers+": ["yijing zaiye","zaiye yijing","yijingzaiye"],
+  "puzzle.c5_p_typist.answers+": ["He Man","Green Vine","heman"],
+  "puzzle.c5_p_gxdate.answers+": ["December 25 1999","25 December 1999","Christmas 1999","Christmas Day","1999-12-25"],
+  "puzzle.c5_p_bday.answers+": ["He Man","Green Vine","heman"],
+  "puzzle.c5_p_night.fields.0.answers+": ["20:30","8:30 pm","8:30 p.m."],
+  "puzzle.c5_p_night.fields.1.answers+": ["22:47","10:47 pm","10:47 p.m."],
+  "puzzle.c5_p_night.fields.2.answers+": ["22:51","10:51 pm","10:51 p.m."],
+  "puzzle.c5_p_typist.near+": {"Xu Jia":"Xu Jia used Wubi; his errors were similar-looking characters.","Millennium Bug":"The Millennium Bug’s posts contain that mistake, but who is the Millennium Bug? Find a person who makes it.","the Millennium Bug":"The Millennium Bug’s posts contain that mistake, but who is the Millennium Bug? Find a person who makes it.","Wang Lei":"Leilei confused 的, 地 and 得.","Liu Yang":"Yangyang confused 那 and 哪.","Su Rui":"Su Rui died in March. The note was typed on the night of April 4.","Zhou Ting":"Zhou Ting died on Millennium Eve."},
+  "puzzle.c5_p_bday.near+": {"Lin Wan":"Lin Wan’s birthday is October 3, 1982.","Xu Jia":"Xu Jia's birthday is December 3, 1981.","Zhou Ting":"Zhou Ting's is July 7.","Song Zhiyuan":"Song Zhiyuan's is March 8.","Su Rui":"Su Rui's is April 20."},
 });

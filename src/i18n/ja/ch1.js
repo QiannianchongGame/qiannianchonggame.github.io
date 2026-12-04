@@ -1,4 +1,5 @@
-Y2K.lang("ja", {
+// Updated translations for the 2026-12-04 source revision.
+Y2K.lang('ja', {
   "thread.1069.title": "三月",
   "thread.1069.posts.0.html": "三月<br><br>1. 梧桐的枝条还是空的<br>2. 桐子落在去年的雪里<br>3. 树下那扇窗一直亮着<br>4. 下课了 有人还没有走<br><br><span class=\"faded\">中国語原文の後に読みと逐行訳を付けています。行番号は詩の本文には含まれません。<br><br>原文の読み（ピンイン）:<br>1. wú tóng de zhī tiáo hái shì kōng de<br>2. tóng zǐ luò zài qù nián de xuě lǐ<br>3. shù xià nà shàn chuāng yì zhí liàng zhe<br>4. xià kè le yǒu rén hái méi yǒu zǒu<br><br>一行ずつの訳:<br>1. アオギリの枝はまだ裸のまま<br>2. 実が去年の雪に落ちる<br>3. 木の下のあの窓はずっと明るい<br>4. 授業が終わっても　まだ帰らない人がいる</span>",
   "thread.1168.title": "夏至",
@@ -16,9 +17,7 @@ Y2K.lang("ja", {
   "note.c1_n_gexun.text": "鳩信のパスワードSSSG：林晩の「三月」は藏頭詩。各行の最初の中国語の字は「梧桐树下」。五筆で四字の語は各字の最初のコードを取る。",
   "file.c1_ticket.html": "<div class=\"scan\"><svg viewBox=\"0 0 640 420\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect width=\"640\" height=\"420\" fill=\"#f3ead2\"/>\n<rect x=\"20\" y=\"20\" width=\"600\" height=\"380\" fill=\"none\" stroke=\"#7a6a4a\" stroke-width=\"2\"/>\n<text x=\"320\" y=\"62\" text-anchor=\"middle\" font-family=\"SimSun, 'Songti SC', serif\" font-size=\"22\" fill=\"#222\">1999 年全省青少年信息学竞赛（复赛）</text>\n<text x=\"320\" y=\"96\" text-anchor=\"middle\" font-family=\"SimSun, 'Songti SC', serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#222\">准　考　证</text>\n<rect x=\"470\" y=\"120\" width=\"110\" height=\"140\" fill=\"#ddd\" stroke=\"#999\"/>\n<text x=\"525\" y=\"195\" text-anchor=\"middle\" font-family=\"SimSun, serif\" font-size=\"14\" fill=\"#888\">（照片）</text>\n<g font-family=\"SimSun, 'Songti SC', serif\" font-size=\"17\" fill=\"#222\">\n<text x=\"50\" y=\"140\">姓　　名：许嘉</text>\n<text x=\"50\" y=\"170\">学　　校：梧城市第七中学</text>\n<text x=\"50\" y=\"200\">准考证号：99-0417</text>\n<text x=\"50\" y=\"230\">考　　点：省城 · 省师范大学计算机楼</text>\n<text x=\"50\" y=\"268\">5 月 16 日（日）　14:00 前报到，住省师大招待所</text>\n<text x=\"50\" y=\"296\">5 月 17 日（一）　笔　试　08:30—11:30</text>\n<text x=\"50\" y=\"324\">5 月 17 日（一）　上机（第三场）　19:00—22:00</text>\n<text x=\"50\" y=\"352\">5 月 18 日（二）　08:30 颁奖，统一返程</text>\n</g>\n<text x=\"50\" y=\"384\" font-family=\"SimSun, serif\" font-size=\"13\" fill=\"#555\">注：上机考试按准考证号分三场。考试期间不得离开考场，不得携带软盘。</text>\n<circle cx=\"540\" cy=\"330\" r=\"46\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"4\" opacity=\"0.8\"/>\n<text x=\"540\" y=\"326\" text-anchor=\"middle\" font-family=\"SimSun, serif\" font-size=\"13\" fill=\"#c0392b\" opacity=\"0.85\">竞赛委员会</text>\n<text x=\"540\" y=\"344\" text-anchor=\"middle\" font-family=\"SimSun, serif\" font-size=\"13\" fill=\"#c0392b\" opacity=\"0.85\">专用章</text>\n</svg></div><details class=\"i18n-notes\"><summary>受験票原本の日本語訳</summary><p>1999年省青少年情報オリンピック・第2次選考。受験票。<br>氏名：許嘉。学校：梧城市第七中学。受験番号：99-0417。<br>会場：省都・省師範大学計算機棟。<br>5月16日（日）：14:00までに受付、大学の宿泊所に宿泊。<br>5月17日（月）：筆記試験08:30—11:30。<br>5月17日（月）：実技試験（第3組）19:00—22:00。<br>5月18日（火）：08:30表彰式、全員で帰校。<br>注：実技は受験番号順に3組。試験中の退室、フロッピーディスクの持ち込みは禁止。</p></details>",
   "file.c1_photo_open.html": "<div class=\"photo\"><svg viewBox=\"0 0 640 420\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect width=\"640\" height=\"420\" fill=\"#4a5258\"/>\n<rect x=\"150\" y=\"60\" width=\"340\" height=\"260\" rx=\"10\" fill=\"#d9d4c5\"/>\n<rect x=\"175\" y=\"82\" width=\"290\" height=\"200\" fill=\"#ffffff\"/>\n<rect x=\"175\" y=\"82\" width=\"290\" height=\"22\" fill=\"#000080\"/>\n<text x=\"183\" y=\"98\" font-family=\"SimSun, serif\" font-size=\"13\" fill=\"#fff\">梧桐树下 - Microsoft Internet Explorer</text>\n<text x=\"320\" y=\"160\" text-anchor=\"middle\" font-family=\"KaiTi, STKaiti, serif\" font-size=\"30\" fill=\"#2e6b2e\">梧桐树下</text>\n<text x=\"320\" y=\"192\" text-anchor=\"middle\" font-family=\"SimSun, serif\" font-size=\"13\" fill=\"#333\">梧城七中学生自己的 BBS</text>\n<text x=\"320\" y=\"240\" text-anchor=\"middle\" font-family=\"SimSun, serif\" font-size=\"12\" fill=\"#666\">在线人数：3</text>\n<rect x=\"250\" y=\"320\" width=\"140\" height=\"20\" fill=\"#bdb7a6\"/>\n<rect x=\"120\" y=\"350\" width=\"400\" height=\"40\" fill=\"#cfc9b8\"/>\n<text x=\"600\" y=\"400\" text-anchor=\"end\" font-family=\"'Courier New', monospace\" font-size=\"22\" fill=\"#ff8a1e\">'98 10 8</text>\n</svg></div><details class=\"i18n-notes\"><summary>写真の文字の日本語訳</summary><p>「梧桐の木の下」— 梧城七中の生徒自身のBBS。オンライン人数：3。カメラの日付：1998年10月8日。</p></details>",
-  "file.c1_unsent.props": {
-    "備考": "未送信"
-  },
+  "file.c1_unsent.props": {"備考":"未送信"},
   "puzzle.c1_p_tid.solvedText": "1137。",
   "puzzle.c1_p_letter.solvedText": "821003。",
   "board.c1_final.words.w_tower": "給水塔",
@@ -187,7 +186,7 @@ Y2K.lang("ja", {
   "puzzle.c1_admin.onSolve.toast": "管理画面のごみ箱・ログイン記録・利用者一覧が使えるようになった。",
   "puzzle.c1_admin.solvedText": "ly1103。「落叶」（luò yè）、1998年11月3日。",
   "puzzle.c1_p_rail.title": "四月の警告",
-  "puzzle.c1_p_rail.prompt": "1173番で趙鵬は、二か月以上前に給水塔の手すりについて注意の投稿があり、「総務課に報告した」と返信もあったと言っている。<br>注意の投稿は何月何日か。その返信を書いたのは誰か。",
+  "puzzle.c1_p_rail.prompt": "1173番で趙鵬は、二か月以上前に自分が給水塔の手すりが緩んでいると投稿し、「総務課に報告した」と返信があったと言っている。<br>注意の投稿は何月何日か。その返信を書いたのは誰か。",
   "puzzle.c1_p_rail.fields.0.label": "投稿日（月日）",
   "puzzle.c1_p_rail.fields.1.label": "「総務課に報告した」と返信した人",
   "puzzle.c1_p_rail.hints.0": "「学校生活」の板で、四月の投稿を探そう。",
@@ -249,7 +248,7 @@ Y2K.lang("ja", {
   "note.c1_n_classbook.text": "許嘉が作成した高校二年二組の名簿。1999年3月改訂、13人の誕生日・役職・BBS IDを収録。林晩の誕生日は1982-10-03。",
   "note.c1_n_draft.text": "ごみ箱にある許嘉の未公開のお知らせ草稿。最後は「Lへ.txt［给L.txt］に書いて、ひとまず隠しておく」。（エクスプローラー：表示→隠しファイルを表示）",
   "note.c1_n_unsent.text": "隠しファイル「Lへ.txt」（给L.txt）：許嘉が林晩に宛てて出さなかった手紙。最後は1999-06-21の朝。「昨日君は、今日伝えたいことがあると言った。僕にもある。」",
-  "note.c1_n_rail.text": "1173番：手すりは錆びて折れた。趙鵬によれば二か月以上前に注意の投稿があり、「総務課に報告した」と返信もあった。宋知遠はすぐ「事故だ、投稿とは関係ない」と言った。",
+  "note.c1_n_rail.text": "1173番：手すりは錆びて折れた。趙鵬は二か月以上前に自分が注意の投稿をし、「総務課に報告した」と返信もあったと言う。宋知遠はすぐ「事故だ、投稿とは関係ない」と言った。",
   "note.c1_n_rail2.text": "1999-04-08、趙鵬が「学校生活」で給水塔の手すりの緩みを指摘。4-09、韓先生が「総務課に報告した」と返信。許嘉はそのあと二度確認したが、「夏休みに修理予定」との返答だった。",
   "col.poem2.text": "落叶\n\n梧桐落叶的时候没有声音\n我捡了一片 夹进新发的课本\n新的城市 新的同桌\n叶子的背面\n还是旧的颜色\n\n訳:\n梧桐の葉が落ちるとき、音はしない\n一枚拾い、新しい教科書に挟む\n新しい街、新しい隣の席\n葉の裏には\nまだ古い色がある",
   "col.poem3.title": "《五月》 — 五月",
@@ -553,7 +552,7 @@ Y2K.lang("ja", {
   "thread.1170.posts.2.html": "管理人に賛成。",
   "thread.1173.title": "手すりが錆びて折れたの？",
   "thread.1173.posts.0.html": "総務の人が、根元が錆びて穴になってて、寄りかかるだけで折れるって。<br>じゃあ、本当に事故なのか、それとも……",
-  "thread.1173.posts.1.html": "二か月以上前に学校生活板で、手すりが緩いって投稿があった！！<br>「総務に報告済み」って返信もあった。<br>その後は？？ 誰か直したの？？",
+  "thread.1173.posts.1.html": "二か月以上前に俺が学校生活板で、手すりが緩いって投稿しただろ！！<br>「総務に報告済み」って返信もあった。<br>その後は？？ 誰か直したの？？",
   "thread.1173.posts.2.html": "ならば学校の管理責任であり、事故だ。<br>特定の投稿とは無関係。勝手に結びつけないように。",
   "thread.1173.posts.3.html": "委員長、どうしてそんなに急いで投稿と無関係って言うの？",
   "thread.1173.posts.4.html": "事実を述べているだけだ。",
@@ -565,7 +564,7 @@ Y2K.lang("ja", {
   "thread.1176.posts.1.html": "ティンティン……私も眠れない……",
   "thread.1176.posts.2.html": "ぎゅっ。もう考えないで。",
   "thread.1180.title": "給水塔についてのお知らせ",
-  "thread.1180.posts.0.html": "給水塔は本日より閉鎖。鉄梯子の入口を施錠し、夏休みに踊り場の手すりを交換します。<br>安全に注意してください。<br>韓立",
+  "thread.1180.posts.0.html": "総務課からの通知を転載：<br><br>給水塔は6月22日より閉鎖し、鉄梯子の入口は施錠済みです。夏休み中に踊り場外側の手すりを交換します。工事期間中は給水塔に近づかないでください。<br>以上、通知いたします。<br><br>梧城市第七中学 総務課<br>1999年6月28日",
   "thread.1180.posts.1.html": "もっと早くやれよ。",
   "thread.1185.title": "夏休みも補習？？？",
   "thread.1185.posts.0.html": "三年になる前の夏休み、一か月補習？？？ 嘘だと言って",
@@ -777,23 +776,12 @@ Y2K.lang("ja", {
   "file.c1_draft.text": "最近の中傷投稿への対応（下書き）\n\n5月17日21:03、おしゃべり広場で誰かが管理人アカウントsysopを使って投稿した。\nあの投稿は僕が書いたものではない。\n16日から18日まで省都の情報科学コンテストに出ており、17日の19時から22時までは試験会場にいた。フロッピーは持ち込み禁止で、ネットワークもなかった。引率の先生に確認できる。\n\n誰かがパスワードを知った。すでに〔己经〕変更し、投稿も非表示にした。\n林晩さんへ——\n\n————\n\nここを三回書き直した。\n最初は自分の弁解に見えた。二回目は学校の通知のようになった。\n彼女は明日も授業に来る。皆は彼女を見ると、またこの投稿の話をするだろう。\nまず短いお知らせを出す。残りは会って話す。\n（Lへ.txt［给L.txt］に書いて、いったん隠しておく。）",
   "note.c1_n_official.text": "公的な説明：1999-06-21の19:40頃、林晩は給水塔の上部の踊り場から転落した。外側の手すりが錆で折れ、警察は事故と認定した。しかし校内では投稿に追い詰められた自殺だと噂された。",
   "dlg.c1_d_unsent.steps.7.npc": "隣にいたけど、許嘉が会いに来たところは見ませんでした。",
-  "puzzle.c1_p_host.answers+": [
-    "7号機",
-    "七号機",
-    "パソコン室7号機"
-  ],
-  "puzzle.c1_p_rail.fields.0.answers+": [
-    "4月8日",
-    "1999年4月8日"
-  ],
-  "puzzle.c1_p_rail.fields.1.answers+": [
-    "韓立",
-    "韓先生",
-    "hanli"
-  ],
+  "puzzle.c1_p_host.answers+": ["7号機","七号機","パソコン室7号機"],
+  "puzzle.c1_p_rail.fields.0.answers+": ["4月8日","1999年4月8日"],
+  "puzzle.c1_p_rail.fields.1.answers+": ["韓立","韓先生","hanli"],
   "board.c1_final.text": "1999年{date}の夕方、林晩は学校の{where}の踊り場に一人で座り、日没を見ていた。{cause}ため転落し、亡くなった。警察の結論は{verdict}だったが、校内では投稿に追い詰められた{rumor}だと噂された。<br><br>投稿の題名は「高校二年二組のあの転校生を暴く」。前の学校では{c1}とし、{c2}と特別な関係があり、よく彼の車に乗ると書かれていた。<br><br>5月17日21:03、投稿者は{acct}と表示され、IPは192.168.1.107、つまりパソコン室の{host}だった。一方、許嘉はその三日間{city}におり、その夜19時から22時まで試験会場にいた。彼の投稿ではありえず、誰かが管理人アカウントを使った。<br><br>5月19日、戻った{deleter}が投稿を削除しパスワードを変更した。それでもほぼ全員が、{blame}自身の投稿だと思った。",
   "file.c1_xiaokan.html": "<h2 style=\"text-align:center\">梧桐</h2>\n<p style=\"text-align:center\" class=\"faded\">梧城市第七中学の校刊・1999年第4号（7月）・生徒組版：許嘉</p>\n<hr>\n<h4>■ 朗報：本校生徒が省情報科学コンテストで受賞</h4>\n<p>5月16日から18日まで、省都で1999年省青少年情報科学コンテストの二次大会が行われた。本校高校二年二組の許嘉が省二等賞を受賞し、本校として同大会の最高成績となった。指導教員：韓立。</p>\n<h4>■ 高校三年の卒業式を開催</h4>\n<p>6月30日午前、講堂で1999年度高校三年の卒業式が行われた。校長は卒業生に「どれほど遠くへ行っても、梧桐路17号を忘れないで」と言葉を贈った。</p>\n<h4>■ 林晩さんを悼む</h4>\n<p>6月21日19時40分頃、本校高校二年二組の林晩さんが学校の給水塔上部の踊り場から転落し、救命措置も及ばず亡くなった。十六歳だった。</p>\n<p>警察の現場検証により、踊り場外側の手すりが錆で破断した事故と認定された。学校は6月22日から給水塔を閉鎖し、全校の設備の安全点検を実施している。</p>\n<p>林晩さんは1998年9月に転入し、文学を愛し、生前は「梧桐の木の下」の創作文芸の管理人を務めた。安らかな眠りを祈る。</p>\n<h4>■ 夏休みの安全について</h4>\n<p>東湖や堀での遊泳、給水塔や塀などへの登攀を禁止する。営業用ネットカフェやゲームセンターには入らないこと。</p>\n<p class=\"faded\" style=\"text-align:right\">——「梧桐」編集部</p>",
-  "file.c1_classbook.html": "<h3 style=\"text-align:center\">梧城七中 高校二年二組 同級生名簿（BBS版）</h3>\n<p style=\"text-align:center\" class=\"faded\">1999年3月改訂・編集：許嘉・担任：顧秋白先生（国語）</p>\n<p>「梧桐の木の下」に登録した同級生13人だけを収録。未登録の人はパソコン室へ。出席番号順。</p>\n<table border=\"1\" cellpadding=\"4\" style=\"border-collapse:collapse;font-size:13px;width:100%\">\n<tr style=\"background:#ddd\"><th>氏名</th><th>性別</th><th>誕生日</th><th>クラスの役割</th><th>BBS ID</th><th>メッセージ</th></tr>\n<tr><td>陳小雨</td><td>女</td><td>1982-05-21</td><td>学習委員／国語係</td><td>xiaoyu</td><td>よく学び、毎日前へ。</td></tr>\n<tr><td>趙鵬</td><td>男</td><td>1981-11-15</td><td>体育委員</td><td>zhaopeng</td><td>バスケットコートで会おう！</td></tr>\n<tr><td>何蔓</td><td>女</td><td>1982-09-16</td><td>コンピュータ係</td><td>qingman</td><td>来年も隣の席になれますように。</td></tr>\n<tr><td>李静</td><td>女</td><td>1982-11-27</td><td>生物係</td><td>lijing</td><td>水曜朝の放送、リクエスト歓迎〜</td></tr>\n<tr><td>林晩</td><td>女</td><td>1982-10-03</td><td>—</td><td>wanfeng</td><td>みんな、ありがとう。</td></tr>\n<tr><td>劉洋</td><td>男</td><td>1982-06-09</td><td>物理係</td><td>liuyang</td><td>千禧ネットカフェで会おう。</td></tr>\n<tr><td>馬俊</td><td>男</td><td>1982-02-11</td><td>数学係</td><td>majun</td><td>教えない。</td></tr>\n<tr><td>宋知遠</td><td>男</td><td>1982-03-08</td><td>学級委員長</td><td>yuanfang</td><td>北京で会おう。</td></tr>\n<tr><td>蘇芮</td><td>女</td><td>1982-04-20</td><td>広報委員</td><td>xiaorui</td><td>おはよう七中！ 放送室で会おう！！</td></tr>\n<tr><td>孫倩</td><td>女</td><td>1982-08-25</td><td>英語係</td><td>sunqian</td><td>（未記入）</td></tr>\n<tr><td>王磊</td><td>男</td><td>1982-01-30</td><td>清掃委員</td><td>leilei</td><td>書き込み遊びは健康にいい！！</td></tr>\n<tr><td>許嘉</td><td>男</td><td>1981-12-03</td><td>パソコン室の生徒管理者</td><td>jia（運営：sysop）</td><td>—</td></tr>\n<tr><td>周婷</td><td>女</td><td>1982-07-07</td><td>文芸委員</td><td>tingting</td><td>ずっと楽しくしていてね〜〜</td></tr>\n</table>\n<p class=\"faded\" style=\"font-size:12px\">（林晩の「クラスの役割」欄は空白。「メッセージ」は本人が鉛筆で書き、許嘉がそのとおり入力した。）</p>",
+  "file.c1_classbook.html": "<h3 style=\"text-align:center\">梧城七中 高校二年二組 同級生名簿（BBS版）</h3>\n<p style=\"text-align:center\" class=\"faded\">1999年3月改訂・編集：許嘉・担任：顧秋白先生（国語）</p>\n<p>「梧桐の木の下」に登録した同級生13人だけを収録。未登録の人はパソコン室へ。出席番号順。</p>\n<table border=\"1\" cellpadding=\"4\" style=\"border-collapse:collapse;font-size:13px;width:100%\">\n<tr style=\"background:#ddd\"><th>氏名</th><th>性別</th><th>誕生日</th><th>クラスの役割</th><th>BBS ID</th><th>メッセージ</th></tr>\n<tr><td>陳小雨</td><td>女</td><td>1982-05-21</td><td>学習委員／国語係</td><td>xiaoyu</td><td>よく学び、毎日前へ。</td></tr>\n<tr><td>趙鵬</td><td>男</td><td>1981-11-15</td><td>体育委員</td><td>zhaopeng</td><td>バスケットコートで会おう！</td></tr>\n<tr><td>何蔓</td><td>女</td><td>1982-09-16</td><td>コンピュータ係</td><td>qingman</td><td>来年も隣の席になれますように。</td></tr>\n<tr><td>李静</td><td>女</td><td>1982-11-27</td><td>生物係</td><td>lijing</td><td>水曜朝の放送、リクエスト歓迎〜</td></tr>\n<tr><td>林晩</td><td>女</td><td>1982-10-03</td><td>—</td><td>wanfeng</td><td>みんな、ありがとう。</td></tr>\n<tr><td>劉洋</td><td>男</td><td>1982-06-09</td><td>物理係</td><td>liuyang</td><td>千禧ネットカフェで会おう。</td></tr>\n<tr><td>馬俊</td><td>男</td><td>1982-02-11</td><td>数学係</td><td>majun</td><td>教えない。</td></tr>\n<tr><td>宋知遠</td><td>男</td><td>1982-03-08</td><td>学級委員長</td><td>yuanfang</td><td>北京で会おう。</td></tr>\n<tr><td>蘇芮</td><td>女</td><td>1982-04-20</td><td>広報委員</td><td>xiaorui</td><td>おはよう七中！ 放送室で会おう！！</td></tr>\n<tr><td>孫倩</td><td>女</td><td>1982-08-25</td><td>英語係</td><td>sunqian</td><td>（未記入）</td></tr>\n<tr><td>王磊</td><td>男</td><td>1982-01-30</td><td>清掃委員</td><td>leilei</td><td>書き込み遊びは健康にいい！！</td></tr>\n<tr><td>許嘉</td><td>男</td><td>1981-12-03</td><td>パソコン室の生徒管理者</td><td>jia（運営：sysop）</td><td>—</td></tr>\n<tr><td>周婷</td><td>女</td><td>1982-07-07</td><td>文芸委員</td><td>tingting</td><td>ずっと楽しくしていてね〜〜</td></tr>\n</table>\n<p class=\"faded\" style=\"font-size:12px\">（みんなが紙に書いたメッセージを僕が入力しました。林晩のは鉛筆書き。クラスの役割がないので、その欄は空白です。）</p>",
   "thread.1138.posts.3.html": "省都のネットカフェからも来られるの？",
-  "puzzle.c1_p_alibi.options.4": "実験棟2階のコンピュータ準備室にいた"
+  "puzzle.c1_p_alibi.options.4": "実験棟2階のコンピュータ準備室にいた",
 });

@@ -1,4 +1,5 @@
-Y2K.lang("en", {
+// Updated translations for the 2026-12-04 source revision.
+Y2K.lang('en', {
   "dlg.c3_d_morning.steps.4.me": "Other people’s too. I’m in the admin panel.",
   "dlg.c3_d_y2kmail.steps.1.me": "It does say 1900. No wonder it wasn’t with the other letters from that February.",
   "dlg.c3_d_rui.steps.3.me": "Their chat mentions an e-card Song Zhiyuan sent her.",
@@ -17,11 +18,9 @@ Y2K.lang("en", {
   "file.c3_news.caption": "Evening News_0216.jpg — Scanned clipping, Wucheng Evening News, February 16, 2000, page 3.",
   "file.c3_news.html": "<div class=\"scan\" style=\"padding:16px 20px;font-family:SimSun,'Songti SC',serif;color:#222;\">\n<div style=\"display:flex;justify-content:space-between;border-bottom:3px double #333;padding-bottom:4px;font-size:12px;\">\n<span style=\"font-size:20px;font-weight:bold;letter-spacing:6px;\">Wucheng Evening News</span>\n<span>Wednesday, February 16, 2000 · Lunar January 12 · Page 3: Society</span></div>\n<div style=\"display:flex;gap:16px;margin-top:10px;\">\n<div style=\"flex:2;border-right:1px solid #999;padding-right:14px;\">\n<div style=\"font-size:18px;font-weight:bold;margin-bottom:6px;\">No. 7 High student drowns in East Lake</div>\n<div style=\"font-size:13px;line-height:1.75;text-indent:2em;\">At around 7 a.m. on February 15, people exercising in East Lake Park discovered a break in the ice near the north bank, with a single glove at its edge, and called the police. A body was recovered and identified as a 17-year-old Senior Three student surnamed Song from Wucheng No. 7 High School.</div>\n<div style=\"font-size:13px;line-height:1.75;text-indent:2em;\">Initial police inquiries indicate that Song left home alone at about 8 p.m. on February 14, later entering a closed section of ice near the north bank and falling through a hole. No signs of a struggle were found. Police provisionally believe he went onto the ice alone at night and lost his footing.</div>\n<div style=\"font-size:13px;line-height:1.75;text-indent:2em;\">East Lake Park management warns that warmer temperatures since the beginning of spring have thinned the ice. Areas around holes marked \"Danger\" are strictly off limits. The outdoor rink will close ahead of schedule on the 20th of this month.</div>\n</div>\n<div style=\"flex:1;font-size:12px;line-height:1.6;\">\n<div style=\"font-weight:bold;font-size:14px;\">Briefs</div>\n<div style=\"margin:4px 0;\">· Wutong Road Lantern Festival opens on the 19th. Admission by ticket.</div>\n<div style=\"margin:4px 0;\">· Following the expansion of local phone numbers, some older telephones require free adjustment at a service office.</div>\n<div style=\"margin:4px 0;\">· Xinhua Bookstore opens a university entrance exam revision section.</div>\n<div style=\"margin-top:10px;border:1px solid #555;padding:6px;text-align:center;\">\n<b>Jinsui Repeat-Play Cassette Player</b><br>Your English listening companion<br>Wuyi Department Store, second floor</div>\n</div></div></div>",
   "file.c3_photo_ice.caption": "East Lake Skating_990117.jpg — Scans of both sides. The photographer is not in the picture.",
-  "file.c3_photo_ice.html": "<div class=\"photo\"><svg viewBox=\"0 0 640 420\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"SimSun, 'Songti SC', serif\">\n<rect width=\"640\" height=\"420\" fill=\"#cfd9e0\"/>\n<rect y=\"0\" width=\"640\" height=\"170\" fill=\"#e9eef1\"/>\n<path d=\"M0 150 Q160 135 320 148 T640 140 L640 170 L0 170Z\" fill=\"#b8c3c9\"/>\n<rect y=\"170\" width=\"640\" height=\"250\" fill=\"#dfe8ee\"/>\n<path d=\"M0 300 L640 280\" stroke=\"#c4d0d8\" stroke-width=\"2\"/>\n<path d=\"M30 360 L610 330\" stroke=\"#c4d0d8\" stroke-width=\"2\"/>\n<!-- 柳树 -->\n<rect x=\"486\" y=\"70\" width=\"16\" height=\"140\" fill=\"#5b4a3a\"/>\n<path d=\"M494 75 Q470 40 440 60\" stroke=\"#5b4a3a\" stroke-width=\"6\" fill=\"none\"/>\n<path d=\"M494 80 Q530 40 565 62\" stroke=\"#5b4a3a\" stroke-width=\"6\" fill=\"none\"/>\n<g stroke=\"#7a6a55\" stroke-width=\"1.5\" fill=\"none\">\n<path d=\"M440 60 Q436 110 444 160\"/><path d=\"M452 54 Q448 110 458 170\"/><path d=\"M466 50 Q462 120 470 175\"/>\n<path d=\"M520 48 Q526 110 518 168\"/><path d=\"M540 52 Q546 115 540 172\"/><path d=\"M558 60 Q566 120 560 165\"/>\n<path d=\"M478 46 Q474 110 482 150\"/><path d=\"M506 44 Q512 105 506 150\"/></g>\n<!-- 木牌 -->\n<rect x=\"566\" y=\"150\" width=\"6\" height=\"70\" fill=\"#6b5435\"/>\n<rect x=\"540\" y=\"138\" width=\"80\" height=\"34\" fill=\"#8a6b42\" stroke=\"#4e3b22\"/>\n<text x=\"580\" y=\"153\" font-size=\"11\" fill=\"#f3ead6\" text-anchor=\"middle\">东湖公园</text>\n<text x=\"580\" y=\"167\" font-size=\"12\" fill=\"#f3ead6\" text-anchor=\"middle\">北 岸</text>\n<!-- 远处危险牌 -->\n<rect x=\"96\" y=\"176\" width=\"4\" height=\"34\" fill=\"#8b1e1e\"/>\n<rect x=\"76\" y=\"170\" width=\"44\" height=\"16\" fill=\"#c22a2a\"/>\n<text x=\"98\" y=\"182\" font-size=\"10\" fill=\"#fff\" text-anchor=\"middle\">危险</text>\n<path d=\"M60 214 Q98 204 136 216 Q98 226 60 214Z\" fill=\"#9fb2bf\"/>\n<!-- 人群剪影 -->\n<g fill=\"#3a3f47\">\n<circle cx=\"150\" cy=\"232\" r=\"11\"/><rect x=\"138\" y=\"244\" width=\"24\" height=\"52\" rx=\"6\"/>\n<circle cx=\"188\" cy=\"228\" r=\"11\"/><rect x=\"176\" y=\"240\" width=\"24\" height=\"56\" rx=\"6\"/>\n<circle cx=\"226\" cy=\"230\" r=\"11\"/><rect x=\"214\" y=\"242\" width=\"24\" height=\"54\" rx=\"6\"/>\n<circle cx=\"264\" cy=\"226\" r=\"11\"/><rect x=\"252\" y=\"238\" width=\"24\" height=\"58\" rx=\"6\"/>\n<circle cx=\"302\" cy=\"230\" r=\"11\"/><rect x=\"290\" y=\"242\" width=\"24\" height=\"54\" rx=\"6\"/>\n<circle cx=\"340\" cy=\"228\" r=\"11\"/><rect x=\"328\" y=\"240\" width=\"24\" height=\"56\" rx=\"6\"/>\n<circle cx=\"378\" cy=\"232\" r=\"11\"/><rect x=\"366\" y=\"244\" width=\"24\" height=\"52\" rx=\"6\"/>\n<circle cx=\"416\" cy=\"230\" r=\"11\"/><rect x=\"404\" y=\"242\" width=\"24\" height=\"54\" rx=\"6\"/>\n<circle cx=\"200\" cy=\"292\" r=\"12\"/><rect x=\"187\" y=\"305\" width=\"26\" height=\"54\" rx=\"6\"/>\n<circle cx=\"250\" cy=\"290\" r=\"12\"/><rect x=\"237\" y=\"303\" width=\"26\" height=\"56\" rx=\"6\"/>\n<circle cx=\"300\" cy=\"292\" r=\"12\"/><rect x=\"287\" y=\"305\" width=\"26\" height=\"54\" rx=\"6\"/>\n<circle cx=\"350\" cy=\"290\" r=\"12\"/><rect x=\"337\" y=\"303\" width=\"26\" height=\"56\" rx=\"6\"/>\n<circle cx=\"400\" cy=\"292\" r=\"12\"/><rect x=\"387\" y=\"305\" width=\"26\" height=\"54\" rx=\"6\"/>\n</g>\n<g fill=\"#b33a3a\"><rect x=\"252\" y=\"246\" width=\"24\" height=\"10\"/><rect x=\"290\" y=\"248\" width=\"24\" height=\"10\"/></g>\n<text x=\"608\" y=\"404\" font-size=\"18\" fill=\"#f08a2a\" text-anchor=\"end\" font-family=\"'Courier New', monospace\" font-weight=\"bold\">99 1 17</text>\n</svg></div>\n<div class=\"scan\" style=\"margin-top:12px;padding:14px 18px;\">\n<div style=\"font-size:12px;color:#7a6a48;\">(Back of photograph)</div>\n<div class=\"hand\" style=\"font-size:16px;line-height:1.9;\">\n1999.1.17 — East Lake — Senior Two, Class 2<br>\nBack row, from left: Zhao Peng, Liu Yang, Zhou Ting, Song Zhiyuan, Wang Lei, Ma Jun, Su Rui, Sun Qian<br>\nFront row, from left: He Man, Chen Xiaoyu, Li Jing, (one other person unclear), Lin Wan<br>\nDapeng said, \"From now on, we meet here for skating. Let's call it the old place!\"</div>\n<div class=\"hand\" style=\"font-size:13px;color:#555;text-align:right;\">— Photograph by Xu Jia</div></div><section class=\"i18n-notes\"><p>Signs in the photograph: 东湖公园 — East Lake Park; 北岸 — North Bank; 危险 — Danger. Date stamp: 99 1 17.</p></section>",
+  "file.c3_photo_ice.html": "<div class=\"photo\"><svg viewBox=\"0 0 640 420\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"SimSun, 'Songti SC', serif\">\n<rect width=\"640\" height=\"420\" fill=\"#cfd9e0\"/>\n<rect y=\"0\" width=\"640\" height=\"170\" fill=\"#e9eef1\"/>\n<path d=\"M0 150 Q160 135 320 148 T640 140 L640 170 L0 170Z\" fill=\"#b8c3c9\"/>\n<rect y=\"170\" width=\"640\" height=\"250\" fill=\"#dfe8ee\"/>\n<path d=\"M0 300 L640 280\" stroke=\"#c4d0d8\" stroke-width=\"2\"/>\n<path d=\"M30 360 L610 330\" stroke=\"#c4d0d8\" stroke-width=\"2\"/>\n<!-- 柳树 -->\n<rect x=\"486\" y=\"70\" width=\"16\" height=\"140\" fill=\"#5b4a3a\"/>\n<path d=\"M494 75 Q470 40 440 60\" stroke=\"#5b4a3a\" stroke-width=\"6\" fill=\"none\"/>\n<path d=\"M494 80 Q530 40 565 62\" stroke=\"#5b4a3a\" stroke-width=\"6\" fill=\"none\"/>\n<g stroke=\"#7a6a55\" stroke-width=\"1.5\" fill=\"none\">\n<path d=\"M440 60 Q436 110 444 160\"/><path d=\"M452 54 Q448 110 458 170\"/><path d=\"M466 50 Q462 120 470 175\"/>\n<path d=\"M520 48 Q526 110 518 168\"/><path d=\"M540 52 Q546 115 540 172\"/><path d=\"M558 60 Q566 120 560 165\"/>\n<path d=\"M478 46 Q474 110 482 150\"/><path d=\"M506 44 Q512 105 506 150\"/></g>\n<!-- 木牌 -->\n<rect x=\"566\" y=\"150\" width=\"6\" height=\"70\" fill=\"#6b5435\"/>\n<rect x=\"540\" y=\"138\" width=\"80\" height=\"34\" fill=\"#8a6b42\" stroke=\"#4e3b22\"/>\n<text x=\"580\" y=\"153\" font-size=\"11\" fill=\"#f3ead6\" text-anchor=\"middle\">东湖公园</text>\n<text x=\"580\" y=\"167\" font-size=\"12\" fill=\"#f3ead6\" text-anchor=\"middle\">北 岸</text>\n<!-- 远处危险牌 -->\n<rect x=\"96\" y=\"176\" width=\"4\" height=\"34\" fill=\"#8b1e1e\"/>\n<rect x=\"76\" y=\"170\" width=\"44\" height=\"16\" fill=\"#c22a2a\"/>\n<text x=\"98\" y=\"182\" font-size=\"10\" fill=\"#fff\" text-anchor=\"middle\">危险</text>\n<path d=\"M60 214 Q98 204 136 216 Q98 226 60 214Z\" fill=\"#9fb2bf\"/>\n<!-- 人群剪影 -->\n<g fill=\"#3a3f47\">\n<circle cx=\"150\" cy=\"232\" r=\"11\"/><rect x=\"138\" y=\"244\" width=\"24\" height=\"52\" rx=\"6\"/>\n<circle cx=\"188\" cy=\"228\" r=\"11\"/><rect x=\"176\" y=\"240\" width=\"24\" height=\"56\" rx=\"6\"/>\n<circle cx=\"226\" cy=\"230\" r=\"11\"/><rect x=\"214\" y=\"242\" width=\"24\" height=\"54\" rx=\"6\"/>\n<circle cx=\"264\" cy=\"226\" r=\"11\"/><rect x=\"252\" y=\"238\" width=\"24\" height=\"58\" rx=\"6\"/>\n<circle cx=\"302\" cy=\"230\" r=\"11\"/><rect x=\"290\" y=\"242\" width=\"24\" height=\"54\" rx=\"6\"/>\n<circle cx=\"340\" cy=\"228\" r=\"11\"/><rect x=\"328\" y=\"240\" width=\"24\" height=\"56\" rx=\"6\"/>\n<circle cx=\"378\" cy=\"232\" r=\"11\"/><rect x=\"366\" y=\"244\" width=\"24\" height=\"52\" rx=\"6\"/>\n<circle cx=\"416\" cy=\"230\" r=\"11\"/><rect x=\"404\" y=\"242\" width=\"24\" height=\"54\" rx=\"6\"/>\n<circle cx=\"200\" cy=\"292\" r=\"12\"/><rect x=\"187\" y=\"305\" width=\"26\" height=\"54\" rx=\"6\"/>\n<circle cx=\"250\" cy=\"290\" r=\"12\"/><rect x=\"237\" y=\"303\" width=\"26\" height=\"56\" rx=\"6\"/>\n<circle cx=\"300\" cy=\"292\" r=\"12\"/><rect x=\"287\" y=\"305\" width=\"26\" height=\"54\" rx=\"6\"/>\n<circle cx=\"350\" cy=\"290\" r=\"12\"/><rect x=\"337\" y=\"303\" width=\"26\" height=\"56\" rx=\"6\"/>\n<circle cx=\"400\" cy=\"292\" r=\"12\"/><rect x=\"387\" y=\"305\" width=\"26\" height=\"54\" rx=\"6\"/>\n</g>\n<g fill=\"#b33a3a\"><rect x=\"252\" y=\"246\" width=\"24\" height=\"10\"/><rect x=\"290\" y=\"248\" width=\"24\" height=\"10\"/></g>\n<text x=\"608\" y=\"404\" font-size=\"18\" fill=\"#f08a2a\" text-anchor=\"end\" font-family=\"'Courier New', monospace\" font-weight=\"bold\">99 1 17</text>\n</svg></div>\n<div class=\"scan\" style=\"margin-top:12px;padding:14px 18px;\">\n<div style=\"font-size:12px;color:#7a6a48;\">(Back of photograph)</div>\n<div class=\"hand\" style=\"font-size:16px;line-height:1.9;\">\n1999.1.17 — East Lake — Senior Two, Class 2<br>\nBack row, from left: Zhao Peng, Liu Yang, Zhou Ting, Song Zhiyuan, Wang Lei, Ma Jun, Su Rui, Sun Qian<br>\nFront row, from left: He Man, Chen Xiaoyu, Li Jing, (one other person unclear), Lin Wan<br>\nZhou Ting said, “Let’s meet here from now on. We’ll call it the old place.”</div>\n<div class=\"hand\" style=\"font-size:13px;color:#555;text-align:right;\">— Photograph by Xu Jia</div></div><section class=\"i18n-notes\"><p>Signs in the photograph: 东湖公园 — East Lake Park; 北岸 — North Bank; 危险 — Danger. Date stamp: 99 1 17.</p></section>",
   "file.c3_ticket.caption": "Ticket Stub.jpg — East Lake rink admission ticket. The back was saved separately.",
-  "file.c3_ticket.props": {
-    "Remarks": "I've hidden the image of the back. I don't want anyone borrowing my computer to see it."
-  },
+  "file.c3_ticket.props": {"Remarks":"I've hidden the image of the back. I don't want anyone borrowing my computer to see it."},
   "file.c3_ticket.html": "<div class=\"scan\" style=\"width:420px;margin:20px auto;padding:0;font-family:SimSun,'Songti SC',serif;border:2px dashed #8a6b42;\">\n<div style=\"display:flex;\">\n<div style=\"flex:3;padding:12px 14px;border-right:2px dashed #8a6b42;\">\n<div style=\"font-size:12px;\">Wucheng East Lake Park Management</div>\n<div style=\"font-size:20px;font-weight:bold;letter-spacing:3px;margin:4px 0;\">Outdoor Rink Admission</div>\n<div style=\"font-size:13px;\">Adult — 3 yuan — Valid on date of issue only</div>\n<div style=\"font-size:12px;margin-top:6px;\">Dangerous areas of ice are strictly off limits. Skate hire extra.</div>\n<div class=\"mono\" style=\"font-size:13px;margin-top:6px;color:#8b1e1e;\">No. 0047521</div></div>\n<div style=\"flex:1;padding:12px 8px;text-align:center;font-size:12px;\">Stub<br><br><span class=\"stamp\" style=\"font-size:13px;\">1999.01.17</span></div>\n</div></div>",
   "file.c3_ticket_back.onOpen.toast": "The handwriting on the back is Lin Wan's.",
   "file.c3_ticket_back.caption": "Ticket Stub_Back.jpg",
@@ -225,9 +224,9 @@ Y2K.lang("en", {
   "thread.1602.posts.4.html": "…All right. I've written it down.",
   "thread.1605.title": "Millennium Internet Café's winter all-night rates!!",
   "thread.1605.posts.0.html": "Winter all-nighter: 10 p.m. to 8 a.m., ten yuan!!<br>Four linked machines in private room 3. Unbeatable for StarCraft 2v2.<br>Mention my name and the owner won't give a discount, but he will throw in an extra bottle of soda.",
-  "thread.1605.posts.1.html": "Does your mum know",
-  "thread.1605.posts.2.html": "My mum thinks I'm studying at your house",
-  "thread.1605.posts.3.html": "??? Then where does MY mum think I am",
+  "thread.1605.posts.1.html": "Finals aren’t even over yet!!",
+  "thread.1605.posts.2.html": "That’s why I said winter break.",
+  "thread.1605.posts.3.html": "…Then count me in.",
   "thread.1605.posts.4.html": "Half the neon in the café's \"千禧\" sign is broken. At night it reads \"千口 Internet Café\" now",
   "thread.1607.title": "Tingting, I miss you so much",
   "thread.1607.posts.0.html": "I was tidying my drawer today and found the pink pen you lent me.<br>You said I could give it back after the millennium.<br>I always sat beside you. Even now, I still look to my right in class.<br>I'm looking after your board. I won't let people say awful things here.",
@@ -273,7 +272,7 @@ Y2K.lang("en", {
   "thread.1625.posts.0.html": "Today is February 1. There are 157 days until July 7.<br>It's a leap year, so February has 29 days. A whole extra day of revision. Thanks, heavens.",
   "thread.1625.posts.1.html": "I checked. It really is 157 days.",
   "thread.1625.posts.2.html": "157 days. An hour less gaming each day means 157 hours. (Liu Yang, reply if you're reading this.)",
-  "thread.1625.posts.3.html": "Read, not replying",
+  "thread.1625.posts.3.html": "Just passing by. Saw nothing.",
   "thread.1628.title": "Happy Year of the Dragon!! New Year's greetings to the whole site",
   "thread.1628.posts.0.html": "Midnight on the dot!! The new millennium's first Spring Festival!!<br>Your King of Spam wishes everyone a lucky Year of the Dragon and a clean sweep of exam passes!!",
   "thread.1628.posts.1.html": "Happy New Year! Already budgeted my lucky money. All going to Millennium Internet Café.",
@@ -330,7 +329,7 @@ Y2K.lang("en", {
   "thread.1649.title": "About the Millennium Bug. I'll only say this once.",
   "thread.1649.posts.0.html": "I'm not the Millennium Bug. I know saying that won't help.<br>I've already〔己经〕 given the police the full server logs from both incidents.<br>If you receive BBS mail signed \"Millennium Bug,\" or someone asks you to go out alone at night, don't go. Tell a teacher or the police. You can tell me too.<br>Don't walk alone at night.<br>Replies to this post are closed.",
   "thread.1652.title": "[Repost] Student affairs notice: walk home together after evening study",
-  "thread.1652.posts.0.html": "Notice from student affairs:<br>Temperatures are rising, and the ice on East Lake has begun to thaw. Students must not go onto the ice.<br>Walk home together after evening study. Do not stay out alone.<br>Report any suspicious meeting requests or messages from strangers to your homeroom teacher immediately.<br>— Reposted by study representative Chen Xiaoyu",
+  "thread.1652.posts.0.html": "(Mr. Gu asked me to repost this on the BBS.)<br><br>NOTICE<br><br>Temperatures are rising and the ice on East Lake is thawing. To ensure student safety:<br>1. Students are strictly forbidden to go onto the ice.<br>2. After evening study, walk home together and do not stay out alone.<br>3. Report messages from strangers or suspicious invitations to your homeroom teacher promptly.<br>By order of Student Affairs.<br><br>Wucheng No. 7 High School, Student Affairs Office<br>February 2000",
   "thread.1652.posts.1.html": "The boys can escort the girls in groups. I'll make the rota. Starts tonight.",
   "thread.1652.posts.2.html": "The radio station people have to be there at half past six in the morning. Could someone come with us then too…",
   "thread.1652.posts.3.html": "I'll come in the mornings. I live near school.",
@@ -434,7 +433,7 @@ Y2K.lang("en", {
   "gx.c3_gx_0109_leilei.lines.1.text": "Not yet. Exams start on the 17th.",
   "gx.c3_gx_0109_leilei.lines.2.text": "Then an all-nighter at Millennium Internet Café! Liu Yang booked room 3",
   "gx.c3_gx_0109_leilei.lines.3.text": "Not going. Server backup",
-  "gx.c3_gx_0109_leilei.lines.4.text": "Marry the server then T_T",
+  "gx.c3_gx_0109_leilei.lines.4.text": "Backup this, backup that. Is that all you think about? T_T",
   "gx.c3_gx_0109_leilei.lines.5.text": "Oh, someone's advertising on Chatterbox. \"Y2K protection cards,\" fifty yuan each. Delete them, will you",
   "gx.c3_gx_0109_leilei.lines.6.text": "Done",
   "gx.c3_gx_0109_leilei.lines.7.text": "Efficient!!",
@@ -591,67 +590,13 @@ Y2K.lang("en", {
   "seg|票根_背面.jpg": "Ticket Stub_Back.jpg",
   "seg|调查": "Investigation",
   "seg|鸽讯": "PigeonChat",
-  "puzzle.c3_p_card.answers+": [
-    "qiannianchongzhidaoshiwomensangexiaoxin",
-    "the millennium bug knows it was the three of us be careful",
-    "millennium bug knows it was us three be careful"
-  ],
-  "puzzle.c3_p_repair.fields.1.answers+": [
-    "February 13 2000",
-    "13 February 2000",
-    "2000-02-13"
-  ],
-  "puzzle.c3_p_y2kmail.answers+": [
-    "February 12 1900",
-    "12 February 1900",
-    "1900-02-12"
-  ],
-  "puzzle.c3_p_seat.answers+": [
-    "Su Rui",
-    "Xiao Rui",
-    "surui"
-  ],
-  "puzzle.c3_p_oldplace.answers+": [
-    "under the willow on the north bank",
-    "under the willow on the north shore",
-    "beneath the willow on the north shore of East Lake",
-    "north bank willow",
-    "north shore willow",
-    "beianliushuxia",
-    "under the willow tree on the north bank",
-    "under the willow tree on the north shore",
-    "under the willow tree on East Lake north bank",
-    "under the willow tree on East Lakes north bank",
-    "under the willow on East Lakes north bank",
-    "under the willow tree on the north bank of East Lake",
-    "the willow tree on the north bank",
-    "the willow tree on the north shore"
-  ],
-  "puzzle.c3_p_jys.answers+": [
-    "computer staff room",
-    "staff room",
-    "computer teaching office",
-    "computer staffroom",
-    "jiaoyanshi"
-  ],
-  "puzzle.c3_p_seat.near+": {
-    "Chen Xiaoyu": "She signed in for the first period. What time was the post sent?",
-    "Xiaoyu": "She signed in for the first period. What time was the post sent?",
-    "Song Zhiyuan": "He was at JF-06.",
-    "Zhou Ting": "She was at JF-08."
-  },
-  "puzzle.c3_p_oldplace.near+": {
-    "north bank": "Be more specific: where on the north bank?",
-    "north shore": "Be more specific: where on the north bank?",
-    "East Lake": "East Lake is large. Which part?",
-    "skating rink": "The rink is large. Where did the class meet?",
-    "East Lake rink": "The rink is large. Where did the class meet?"
-  },
-  "puzzle.c3_p_jys.near+": {
-    "computer lab": "The computer lab machines are all named JF-xx.",
-    "lab building": "Which room in the lab building?",
-    "second floor of the lab building": "Which room on the second floor?",
-    "library": "The library machine is TSG-01.",
-    "principals office": "The principal's office machine is XZS-01."
-  }
+  "puzzle.c3_p_card.answers+": ["qiannianchongzhidaoshiwomensangexiaoxin","the millennium bug knows it was the three of us be careful","millennium bug knows it was us three be careful"],
+  "puzzle.c3_p_repair.fields.1.answers+": ["February 13 2000","13 February 2000","2000-02-13"],
+  "puzzle.c3_p_y2kmail.answers+": ["February 12 1900","12 February 1900","1900-02-12"],
+  "puzzle.c3_p_seat.answers+": ["Su Rui","Xiao Rui","surui"],
+  "puzzle.c3_p_oldplace.answers+": ["under the willow on the north bank","under the willow on the north shore","beneath the willow on the north shore of East Lake","north bank willow","north shore willow","beianliushuxia","under the willow tree on the north bank","under the willow tree on the north shore","under the willow tree on East Lake north bank","under the willow tree on East Lakes north bank","under the willow on East Lakes north bank","under the willow tree on the north bank of East Lake","the willow tree on the north bank","the willow tree on the north shore"],
+  "puzzle.c3_p_jys.answers+": ["computer staff room","staff room","computer teaching office","computer staffroom","jiaoyanshi"],
+  "puzzle.c3_p_seat.near+": {"Chen Xiaoyu":"She signed in for the first period. What time was the post sent?","Xiaoyu":"She signed in for the first period. What time was the post sent?","Song Zhiyuan":"He was at JF-06.","Zhou Ting":"She was at JF-08."},
+  "puzzle.c3_p_oldplace.near+": {"north bank":"Be more specific: where on the north bank?","north shore":"Be more specific: where on the north bank?","East Lake":"East Lake is large. Which part?","skating rink":"The rink is large. Where did the class meet?","East Lake rink":"The rink is large. Where did the class meet?"},
+  "puzzle.c3_p_jys.near+": {"computer lab":"The computer lab machines are all named JF-xx.","lab building":"Which room in the lab building?","second floor of the lab building":"Which room on the second floor?","library":"The library machine is TSG-01.","principals office":"The principal's office machine is XZS-01."},
 });
