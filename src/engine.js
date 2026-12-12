@@ -1533,7 +1533,7 @@ const Y2K = (() => {
   function showAuthorNote(panel, opener, onClose) {
     const body = titlePanel(panel, _t('《千年虫》更新公告'), opener, onClose);
     body.parentElement.classList.add('author-note');
-    const studioUrl = 'https://automatic-wildfowl-d0ch94a37e6e3-1533818985.tcloudbaseapp.com/games.html';
+    const studioUrl = 'https://sharkgamecenter.github.io/';
     const recommendedUrl = 'https://qiannianchongdlzp.github.io/';
     const backupUrl = 'https://lumi.66rpg.com/works/4x6hak0n5534';
     body.append(
